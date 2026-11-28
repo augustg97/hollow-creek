@@ -1,0 +1,444 @@
+{
+ "about": "The throng's figures: tools/bake_throng.mjs from the distant bodies (people/distantbody.ts), read by src/people/throng.ts. RGBA8 frames a vertex a frame (position in the kind's box, 8 bits an axis; normal octahedral, 4 bits an axis, high nibble x); index lists Uint16; anchors Uint16 (a hanging hair vertex's crown vertex, else itself); regions Uint8 (0 skin, 1 hair, 2 top, 3 bottom, 4 feet, 5 eyes, 6 a dress above the waist, 7 a MetaHuman head's skin, 8 hair in front of the ears below the eyes); height: the baked body standing (with its hair), stature: its spec's (what an instance's height is scaled against).",
+ "made": "2026-10-20",
+ "bytes": 2042404,
+ "frames": 59,
+ "clips": [
+  {
+   "name": "stand",
+   "source": "idle_a",
+   "offset": 0,
+   "frames": 8,
+   "driven": false,
+   "seconds": 8.0333
+  },
+  {
+   "name": "walk",
+   "source": "walk",
+   "offset": 8,
+   "frames": 12,
+   "driven": true,
+   "seconds": 1.1
+  },
+  {
+   "name": "walk_slow",
+   "source": "walk_slow",
+   "offset": 20,
+   "frames": 12,
+   "driven": true,
+   "seconds": 1.5
+  },
+  {
+   "name": "talk",
+   "source": "talk_a",
+   "offset": 32,
+   "frames": 8,
+   "driven": false,
+   "seconds": 4.0333
+  },
+  {
+   "name": "sit",
+   "source": "sit_idle",
+   "offset": 40,
+   "frames": 3,
+   "driven": false,
+   "seconds": 4.5333
+  },
+  {
+   "name": "kneel",
+   "source": "garden_kneel",
+   "offset": 43,
+   "frames": 6,
+   "driven": false,
+   "seconds": 2.2667
+  },
+  {
+   "name": "run",
+   "source": "run",
+   "offset": 49,
+   "frames": 10,
+   "driven": true,
+   "seconds": 0.8333
+  }
+ ],
+ "kinds": [
+  {
+   "name": "woman",
+   "source": {
+    "id": "defne",
+    "hair": "Hair_L_Straight",
+    "dress": "own"
+   },
+   "height": 1.6467,
+   "stature": 1.63,
+   "verts": 1967,
+   "frames": 59,
+   "bmin": [
+    -0.63806,
+    0,
+    -0.50287
+   ],
+   "bsize": [
+    1.36526,
+    1.64957,
+    1.45322
+   ],
+   "stride": {
+    "walk": 0.9106,
+    "walk_slow": 0.817,
+    "run": 1.329
+   },
+   "parts": {
+    "mh_hair:Hair_L_Straight": 1,
+    "mh_skin_body": 0,
+    "clothes:elvs_ruffle_sleeve_peasant_blouse_1": 2,
+    "clothes:mindfront_f_dress_09": 3,
+    "clothes:toigo_flats": 4,
+    "mh_skin_head": 0,
+    "mh_eye": 5
+   },
+   "counts": {
+    "welded": 926,
+    "hidden": 1240,
+    "total": 11235,
+    "tris": 14822,
+    "nearTris": 4836,
+    "farTris": 1565,
+    "verts": 1967,
+    "farVerts": 594,
+    "shadowVerts": 298,
+    "shadowTris": 649,
+    "hanging": 255,
+    "worstPositionMm": 3.23,
+    "worstNormalDeg": 15.7,
+    "nearByRegion": [
+     817,
+     414,
+     126,
+     290,
+     293,
+     27
+    ],
+    "farByRegion": [
+     216,
+     123,
+     61,
+     156,
+     38,
+     0
+    ],
+    "hangFrom": 1.4816,
+    "earZ": 0.0322,
+    "hangingFront": 106,
+    "eyes": 1.5442
+   },
+   "vat": {
+    "offset": 0,
+    "length": 464212
+   },
+   "near": {
+    "offset": 464212,
+    "length": 14508
+   },
+   "far": {
+    "offset": 493228,
+    "length": 4695
+   },
+   "shadow": {
+    "offset": 502620,
+    "length": 1947
+   },
+   "anchor": {
+    "offset": 506516,
+    "length": 1967
+   },
+   "region": {
+    "offset": 510452,
+    "length": 1967
+   }
+  },
+  {
+   "name": "man",
+   "source": {
+    "id": "teo",
+    "hair": null,
+    "dress": "own"
+   },
+   "height": 1.83,
+   "stature": 1.78,
+   "verts": 1990,
+   "frames": 59,
+   "bmin": [
+    -0.76795,
+    0,
+    -0.57971
+   ],
+   "bsize": [
+    1.61887,
+    1.83311,
+    1.63127
+   ],
+   "stride": {
+    "walk": 0.9381,
+    "walk_slow": 0.8402,
+    "run": 1.3801
+   },
+   "parts": {
+    "mh_hair:Hair_S_SweptUp": 1,
+    "mh_skin_body": 0,
+    "clothes:elvs_male_boho_top1": 2,
+    "clothes:elvs_male_trouser": 3,
+    "clothes:toigo_ankle_boots_male": 4,
+    "mh_skin_head": 0,
+    "mh_eye": 5
+   },
+   "counts": {
+    "welded": 968,
+    "hidden": 729,
+    "total": 18493,
+    "tris": 18340,
+    "nearTris": 5580,
+    "farTris": 1626,
+    "verts": 1990,
+    "farVerts": 592,
+    "shadowVerts": 296,
+    "shadowTris": 708,
+    "hanging": 59,
+    "worstPositionMm": 3.59,
+    "worstNormalDeg": 15.7,
+    "nearByRegion": [
+     581,
+     427,
+     346,
+     344,
+     260,
+     32
+    ],
+    "farByRegion": [
+     117,
+     126,
+     154,
+     134,
+     61,
+     0
+    ],
+    "hangFrom": 1.6273,
+    "earZ": 0.029,
+    "hangingFront": 40,
+    "eyes": 1.7018
+   },
+   "vat": {
+    "offset": 512420,
+    "length": 469640
+   },
+   "near": {
+    "offset": 982060,
+    "length": 16740
+   },
+   "far": {
+    "offset": 1015540,
+    "length": 4878
+   },
+   "shadow": {
+    "offset": 1025296,
+    "length": 2124
+   },
+   "anchor": {
+    "offset": 1029544,
+    "length": 1990
+   },
+   "region": {
+    "offset": 1033524,
+    "length": 1990
+   }
+  },
+  {
+   "name": "youth",
+   "source": {
+    "id": "kid-youth-f-light",
+    "hair": null,
+    "dress": "own"
+   },
+   "height": 1.6606,
+   "stature": 1.62,
+   "verts": 1985,
+   "frames": 59,
+   "bmin": [
+    -0.65773,
+    0,
+    -0.51492
+   ],
+   "bsize": [
+    1.39091,
+    1.66376,
+    1.43932
+   ],
+   "stride": {
+    "walk": 0.8902,
+    "walk_slow": 0.7989,
+    "run": 1.2975
+   },
+   "parts": {
+    "eyes": 5,
+    "hair:ponytail01": 1,
+    "clothes:joepal_crude_t-shirt_female": 2,
+    "clothes:toigo_ankle_boots_female": 4,
+    "clothes:toigo_wool_pants": 3,
+    "skin": 0
+   },
+   "counts": {
+    "welded": 747,
+    "hidden": 1487,
+    "total": 7193,
+    "tris": 11157,
+    "nearTris": 3522,
+    "farTris": 1055,
+    "verts": 1985,
+    "farVerts": 594,
+    "shadowVerts": 297,
+    "shadowTris": 504,
+    "hanging": 152,
+    "worstPositionMm": 3.26,
+    "worstNormalDeg": 15.6,
+    "nearByRegion": [
+     731,
+     424,
+     221,
+     308,
+     249,
+     52
+    ],
+    "farByRegion": [
+     210,
+     129,
+     87,
+     112,
+     39,
+     17
+    ],
+    "hangFrom": 1.4715,
+    "earZ": 0.0243,
+    "hangingFront": 21,
+    "eyes": 1.5396
+   },
+   "vat": {
+    "offset": 1035516,
+    "length": 468460
+   },
+   "near": {
+    "offset": 1503976,
+    "length": 10566
+   },
+   "far": {
+    "offset": 1525108,
+    "length": 3165
+   },
+   "shadow": {
+    "offset": 1531440,
+    "length": 1512
+   },
+   "anchor": {
+    "offset": 1534464,
+    "length": 1985
+   },
+   "region": {
+    "offset": 1538436,
+    "length": 1985
+   }
+  },
+  {
+   "name": "child",
+   "source": {
+    "id": "kid-child-f-light",
+    "hair": null,
+    "dress": "own"
+   },
+   "height": 1.3262,
+   "stature": 1.3,
+   "verts": 1985,
+   "frames": 59,
+   "bmin": [
+    -0.52219,
+    0,
+    -0.41217
+   ],
+   "bsize": [
+    1.12601,
+    1.32828,
+    1.16333
+   ],
+   "stride": {
+    "walk": 0.9001,
+    "walk_slow": 0.8086,
+    "run": 1.2522
+   },
+   "parts": {
+    "eyes": 5,
+    "hair:ponytail01": 1,
+    "clothes:cortu_cargo_pants": 3,
+    "clothes:elvs_crude_t-shirt_male": 2,
+    "clothes:punkduck_comfortable_sneakers": 4,
+    "skin": 0
+   },
+   "counts": {
+    "welded": 678,
+    "hidden": 3159,
+    "total": 7340,
+    "tris": 11396,
+    "nearTris": 3220,
+    "farTris": 921,
+    "verts": 1985,
+    "farVerts": 591,
+    "shadowVerts": 299,
+    "shadowTris": 452,
+    "hanging": 144,
+    "worstPositionMm": 2.6,
+    "worstNormalDeg": 15.7,
+    "nearByRegion": [
+     989,
+     397,
+     219,
+     70,
+     226,
+     84
+    ],
+    "farByRegion": [
+     256,
+     117,
+     62,
+     67,
+     73,
+     16
+    ],
+    "hangFrom": 1.1691,
+    "earZ": 0.0112,
+    "hangingFront": 15,
+    "eyes": 1.2214
+   },
+   "vat": {
+    "offset": 1540424,
+    "length": 468460
+   },
+   "near": {
+    "offset": 2008884,
+    "length": 9660
+   },
+   "far": {
+    "offset": 2028204,
+    "length": 2763
+   },
+   "shadow": {
+    "offset": 2033732,
+    "length": 1356
+   },
+   "anchor": {
+    "offset": 2036444,
+    "length": 1985
+   },
+   "region": {
+    "offset": 2040416,
+    "length": 1985
+   }
+  }
+ ]
+}
