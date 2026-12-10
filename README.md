@@ -1,6 +1,6 @@
 # Hollow Creek
 
-A hamlet of thirty on a river, in its own century, and the parish of thousands that grows round it, in real-time 3D in your browser. People are born, grow up, work, pair, fall ill and are buried through the turning year; beyond the houses you see, a parish finds things out, makes its law a step at a time after what went wrong, banks its river and goes over the ridge for more land, with nothing laid out in advance. Its register is as plain as a real one, and as hard: a child buried, a child left without, a house that parted, each in a few words and never more.
+A hamlet of thirty on a river, in its own century, and the society that grows from it, in real-time 3D in your browser. People are born, grow up, work, pair, fall ill and are buried through the turning year. The society begins as the thirty and grows only from them, by births and by households that come up the west road, and everyone in it is drawn and lived in the world: it finds things out, makes its law a step at a time after what went wrong, and lays streets, wards and settlements of its own up the valley and over the river, with nothing laid out in advance. Its register is as plain as a real one, and as hard: a child buried, a child left without, a house that parted, each in a few words and never more.
 
 **Open it: https://augustg97.github.io/hollow-creek/**
 
