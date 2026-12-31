@@ -238,7 +238,7 @@
         "EXT_meshopt_compression": {
           "buffer": 0,
           "byteOffset": 59084,
-          "byteLength": 125798,
+          "byteLength": 125801,
           "mode": "ATTRIBUTES",
           "byteStride": 4,
           "count": 33457
@@ -252,7 +252,7 @@
       "extensions": {
         "EXT_meshopt_compression": {
           "buffer": 0,
-          "byteOffset": 184884,
+          "byteOffset": 184888,
           "byteLength": 2527,
           "mode": "ATTRIBUTES",
           "byteStride": 64,
@@ -269,7 +269,7 @@
       "extensions": {
         "EXT_meshopt_compression": {
           "buffer": 0,
-          "byteOffset": 187412,
+          "byteOffset": 187416,
           "byteLength": 155047,
           "mode": "ATTRIBUTES",
           "byteStride": 8,
@@ -286,7 +286,7 @@
       "extensions": {
         "EXT_meshopt_compression": {
           "buffer": 0,
-          "byteOffset": 342460,
+          "byteOffset": 342464,
           "byteLength": 186343,
           "mode": "ATTRIBUTES",
           "byteStride": 8,
@@ -303,7 +303,7 @@
       "extensions": {
         "EXT_meshopt_compression": {
           "buffer": 0,
-          "byteOffset": 528804,
+          "byteOffset": 528808,
           "byteLength": 104026,
           "mode": "ATTRIBUTES",
           "byteStride": 4,
@@ -320,7 +320,7 @@
       "extensions": {
         "EXT_meshopt_compression": {
           "buffer": 0,
-          "byteOffset": 632832,
+          "byteOffset": 632836,
           "byteLength": 187864,
           "mode": "ATTRIBUTES",
           "byteStride": 8,
@@ -337,7 +337,7 @@
       "extensions": {
         "EXT_meshopt_compression": {
           "buffer": 0,
-          "byteOffset": 820696,
+          "byteOffset": 820700,
           "byteLength": 20924,
           "mode": "ATTRIBUTES",
           "byteStride": 8,
@@ -354,7 +354,7 @@
       "extensions": {
         "EXT_meshopt_compression": {
           "buffer": 0,
-          "byteOffset": 841620,
+          "byteOffset": 841624,
           "byteLength": 22574,
           "mode": "ATTRIBUTES",
           "byteStride": 8,
@@ -371,7 +371,7 @@
       "extensions": {
         "EXT_meshopt_compression": {
           "buffer": 0,
-          "byteOffset": 864196,
+          "byteOffset": 864200,
           "byteLength": 51902,
           "mode": "ATTRIBUTES",
           "byteStride": 8,
@@ -388,7 +388,7 @@
       "extensions": {
         "EXT_meshopt_compression": {
           "buffer": 0,
-          "byteOffset": 916100,
+          "byteOffset": 916104,
           "byteLength": 36821,
           "mode": "ATTRIBUTES",
           "byteStride": 8,
@@ -405,7 +405,7 @@
       "extensions": {
         "EXT_meshopt_compression": {
           "buffer": 0,
-          "byteOffset": 952924,
+          "byteOffset": 952928,
           "byteLength": 45827,
           "mode": "ATTRIBUTES",
           "byteStride": 8,
@@ -468,7 +468,7 @@
   "buffers": [
     {
       "uri": "mara.hair-Hair_S_LowPonytail.bin",
-      "byteLength": 998752
+      "byteLength": 998756
     },
     {
       "byteLength": 2860552,
@@ -492,7 +492,7 @@
             "melanin": 0.302,
             "redness": 0.104,
             "whiteness": 0.7,
-            "white_seed_below": 0.5725,
+            "white_seed_below": 0.3333,
             "white_share": 0.731,
             "fibre_linear": [
               0.325,

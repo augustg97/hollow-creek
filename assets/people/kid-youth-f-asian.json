@@ -9,44 +9,49 @@
  },
  "movement": {
   "walk_speed": 1.25,
-  "stride": 1.0,
-  "lean": 0.0,
+  "stride": 1,
+  "lean": 0,
   "arm_swing": 1.1,
   "idle_sway": 0.9,
   "idle_clip": "idle_c"
  },
  "gltf": "kid-youth-f-asian.gltf",
  "lod": "kid-youth-f-asian.lod.glb",
- "portrait": null,
+ "portrait": "kid-youth-f-asian.portrait.jpg",
  "build": {
-  "hash": "dcfdb1ed5f01fbbe",
+  "hash": "5a290acc0632bced",
   "spec": "people/kid-youth-f-asian.json",
   "mpfb": "2.0.17",
   "blender": "5.2.2 LTS",
-  "date": "2026-10-07",
-  "seconds": 9.8
+  "date": "2026-12-29",
+  "seconds": 34.4
  },
  "stats": {
   "height_m": 1.579,
-  "tris": 42866,
-  "lod_tris": 14887,
-  "geometry_bytes": 897032,
-  "lod_bytes": 242392,
-  "texture_bytes": 5730203,
-  "texture_mb_gpu": 71.8,
+  "tris": 62771,
+  "lod_tris": 17907,
+  "geometry_bytes": 1161360,
+  "lod_bytes": 320176,
+  "texture_bytes": 3354789,
+  "texture_mb_gpu": 33.6,
   "textures": [
-   "20faf45f2b057a34cec6.png",
-   "4172045efd7861a432fb.png",
-   "7579bf376d2dd818fae2.jpg",
-   "a1a6dbca2a7dfbdf3df5.jpg",
-   "df7e7692493c92efeb79.png",
-   "a1fa55059ae18b2cc72e.png",
+   "a6d3e2c2ae985fed32d9.png",
    "8832d0bec37ebf4e44ee.png",
    "786fc56cdb4d5fd8520f.png",
-   "aa3d28f90af771cbd3d6.png",
-   "2f61e3fd041b5bce01c9.jpg",
+   "f335769ab7173d80fc42.png",
    "02a6c6e1cfdd67c0ba25.png",
-   "4fc2f041608a1981e960.jpg"
+   "4fc2f041608a1981e960.jpg",
+   "1080d5076722b69d0b67.jpg",
+   "f56e1b70412020f86052.jpg",
+   "82a11c501a14eb8f87b5.jpg",
+   "6dd9239029959745fadd.jpg",
+   "07ee1572a31432f9ff99.jpg",
+   "954ec183425b36e47437.jpg",
+   "1af1efe5a1e0267fb316.jpg",
+   "1b37b5d3b0c5dcf444b7.jpg",
+   "01225d059108e6f135dc.jpg",
+   "971dd5cffca149a0665a.jpg",
+   "4c8bef29d944128efa57.jpg"
   ],
   "morph_targets": 74
  },
@@ -67,7 +72,7 @@
   },
   {
    "kind": "eyebrows",
-   "name": "eyebrow002",
+   "name": "eyebrow010",
    "license": "CC0",
    "author": "makehuman_system",
    "pack": "makehuman_system_assets"
@@ -95,31 +100,10 @@
   },
   {
    "kind": "hair",
-   "name": "ponytail01",
-   "license": "CC0",
-   "author": "makehuman_system",
-   "pack": "makehuman_system_assets"
-  },
-  {
-   "kind": "clothes",
-   "name": "mindfront_knitted_sweater_02",
-   "license": "CC-BY",
-   "author": "Mindfront",
-   "pack": "shirts02"
-  },
-  {
-   "kind": "clothes",
-   "name": "toigo_wool_pants",
-   "license": "CC0",
-   "author": "MargaretToigo",
-   "pack": "pants01"
-  },
-  {
-   "kind": "clothes",
-   "name": "toigo_ankle_boots_female",
-   "license": "CC0",
-   "author": "MargaretToigo",
-   "pack": "shoes01"
+   "name": "hc_ponytail",
+   "license": "own",
+   "author": "",
+   "pack": "tools/kid_hair.py"
   }
  ],
  "license": "CC0 body (MPFB); asset licences listed per asset",
@@ -134,31 +118,45 @@
    "skin"
   ],
   "hair": [
-   "eyebrows:eyebrow002",
-   "hair:ponytail01"
+   "eyebrows:eyebrow010",
+   "hair:tail"
   ],
   "clothes": [
-   "clothes:mindfront_knitted_sweater_02",
-   "clothes:toigo_wool_pants"
+   "clothes:hc_linen_frock"
   ]
  },
  "tint_base": {
-  "skin": "#EBBEA0",
+  "skin": "#EABEA9",
   "hair": "#C8C8C8",
   "clothes": {
-   "clothes:mindfront_knitted_sweater_02": "#DCDCDC",
-   "clothes:toigo_wool_pants": "#DCDCDC"
+   "clothes:hc_linen_frock": "#DCDCDC"
   },
-  "skin_L": 80.2
+  "skin_L": 80.3
  },
  "tint_default": {
-  "skin": null,
+  "skin": "#D9AE88",
   "hair": "#1A1512",
   "clothes": {
-   "clothes:mindfront_knitted_sweater_02": "#4A706B",
-   "clothes:toigo_wool_pants": "#4A4E57"
+   "clothes:hc_linen_frock": "#A8905E"
   }
  },
  "hip_m": 0.843,
- "head_m": 1.427
+ "head_m": 1.427,
+ "hangs": {
+  "clothes:hc_linen_stockings": "none",
+  "clothes:hc_linen_frock": "gown",
+  "clothes:hc_linen_kerchief": "none",
+  "clothes:hc_linen_sash": "none",
+  "clothes:hc_leather_shoes": "none"
+ },
+ "front": {
+  "cut": {
+   "body": 18.3,
+   "worn": 14.7,
+   "out": 14.7
+  },
+  "body": 18.3,
+  "worn": 12.8,
+  "out": 12.8
+ }
 }

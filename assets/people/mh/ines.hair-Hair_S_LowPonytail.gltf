@@ -270,7 +270,7 @@
         "EXT_meshopt_compression": {
           "buffer": 0,
           "byteOffset": 187444,
-          "byteLength": 154806,
+          "byteLength": 154807,
           "mode": "ATTRIBUTES",
           "byteStride": 8,
           "count": 33457
@@ -287,7 +287,7 @@
         "EXT_meshopt_compression": {
           "buffer": 0,
           "byteOffset": 342252,
-          "byteLength": 186208,
+          "byteLength": 186223,
           "mode": "ATTRIBUTES",
           "byteStride": 8,
           "count": 33457
@@ -303,7 +303,7 @@
       "extensions": {
         "EXT_meshopt_compression": {
           "buffer": 0,
-          "byteOffset": 528460,
+          "byteOffset": 528476,
           "byteLength": 104026,
           "mode": "ATTRIBUTES",
           "byteStride": 4,
@@ -320,8 +320,8 @@
       "extensions": {
         "EXT_meshopt_compression": {
           "buffer": 0,
-          "byteOffset": 632488,
-          "byteLength": 187831,
+          "byteOffset": 632504,
+          "byteLength": 187829,
           "mode": "ATTRIBUTES",
           "byteStride": 8,
           "count": 33457
@@ -337,7 +337,7 @@
       "extensions": {
         "EXT_meshopt_compression": {
           "buffer": 0,
-          "byteOffset": 820320,
+          "byteOffset": 820336,
           "byteLength": 21006,
           "mode": "ATTRIBUTES",
           "byteStride": 8,
@@ -354,8 +354,8 @@
       "extensions": {
         "EXT_meshopt_compression": {
           "buffer": 0,
-          "byteOffset": 841328,
-          "byteLength": 22157,
+          "byteOffset": 841344,
+          "byteLength": 22153,
           "mode": "ATTRIBUTES",
           "byteStride": 8,
           "count": 33457
@@ -371,8 +371,8 @@
       "extensions": {
         "EXT_meshopt_compression": {
           "buffer": 0,
-          "byteOffset": 863488,
-          "byteLength": 52508,
+          "byteOffset": 863500,
+          "byteLength": 52510,
           "mode": "ATTRIBUTES",
           "byteStride": 8,
           "count": 33457
@@ -388,8 +388,8 @@
       "extensions": {
         "EXT_meshopt_compression": {
           "buffer": 0,
-          "byteOffset": 915996,
-          "byteLength": 36364,
+          "byteOffset": 916012,
+          "byteLength": 36366,
           "mode": "ATTRIBUTES",
           "byteStride": 8,
           "count": 33457
@@ -405,8 +405,8 @@
       "extensions": {
         "EXT_meshopt_compression": {
           "buffer": 0,
-          "byteOffset": 952360,
-          "byteLength": 45791,
+          "byteOffset": 952380,
+          "byteLength": 45789,
           "mode": "ATTRIBUTES",
           "byteStride": 8,
           "count": 33457
@@ -452,7 +452,7 @@
     {
       "name": "mh_hair:Hair_S_LowPonytail.base",
       "mimeType": "image/webp",
-      "uri": "textures/0a128f0af3769977ab6a.webp"
+      "uri": "textures/bca9e9399eb882015587.webp"
     },
     {
       "name": "mh_hair:Hair_S_LowPonytail.attribute",
@@ -468,7 +468,7 @@
   "buffers": [
     {
       "uri": "ines.hair-Hair_S_LowPonytail.bin",
-      "byteLength": 998152
+      "byteLength": 998172
     },
     {
       "byteLength": 2860552,
@@ -489,35 +489,35 @@
           "lod": 0,
           "layout": "Card Compact (EHairTextureLayout::Layout2)",
           "colour": {
-            "melanin": 0.802,
-            "redness": 0.021,
+            "melanin": 0.75,
+            "redness": 0.34,
             "whiteness": 0,
             "white_seed_below": 0,
             "white_share": 0,
             "fibre_linear": [
-              0.0169,
-              0.0051,
-              0.0006
+              0.0321,
+              0.0101,
+              0.0011
             ],
             "fibre_white_linear": [
-              0.1751,
-              0.167,
-              0.1588
+              0.1914,
+              0.1819,
+              0.1724
             ],
             "swatch_linear": [
-              0.0168,
-              0.0052,
-              0.0006
+              0.0363,
+              0.0093,
+              0.0011
             ],
             "white_linear": [
-              0.1751,
-              0.167,
-              0.1588
+              0.1914,
+              0.1819,
+              0.1724
             ],
             "mean_linear": [
-              0.0168,
-              0.0052,
-              0.0006
+              0.0363,
+              0.0093,
+              0.0011
             ],
             "white_model": "absorption",
             "swatch_white_linear": [

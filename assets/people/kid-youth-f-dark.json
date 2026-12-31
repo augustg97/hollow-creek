@@ -9,44 +9,47 @@
  },
  "movement": {
   "walk_speed": 1.25,
-  "stride": 1.0,
-  "lean": 0.0,
+  "stride": 1,
+  "lean": 0,
   "arm_swing": 1.1,
   "idle_sway": 0.9,
   "idle_clip": "idle_d"
  },
  "gltf": "kid-youth-f-dark.gltf",
  "lod": "kid-youth-f-dark.lod.glb",
- "portrait": null,
+ "portrait": "kid-youth-f-dark.portrait.jpg",
  "build": {
-  "hash": "9f3f20b9e4c55b60",
+  "hash": "053e24a190c04b75",
   "spec": "people/kid-youth-f-dark.json",
   "mpfb": "2.0.17",
   "blender": "5.2.2 LTS",
-  "date": "2026-10-07",
-  "seconds": 13.8
+  "date": "2026-12-29",
+  "seconds": 39.6
  },
  "stats": {
   "height_m": 1.639,
-  "tris": 79398,
-  "lod_tris": 25848,
-  "geometry_bytes": 1196988,
-  "lod_bytes": 349216,
-  "texture_bytes": 4989066,
-  "texture_mb_gpu": 71.8,
+  "tris": 83357,
+  "lod_tris": 22337,
+  "geometry_bytes": 1433332,
+  "lod_bytes": 390908,
+  "texture_bytes": 3453621,
+  "texture_mb_gpu": 36.4,
   "textures": [
-   "f5bbe3fb6e16e54c3be1.jpg",
-   "7579bf376d2dd818fae2.jpg",
-   "a1a6dbca2a7dfbdf3df5.jpg",
-   "df7e7692493c92efeb79.png",
-   "a1fa55059ae18b2cc72e.png",
+   "ac47facacbac200fc7f1.png",
    "8832d0bec37ebf4e44ee.png",
    "786fc56cdb4d5fd8520f.png",
-   "b9a71ce4cffde6d8b571.png",
-   "83e2457ad7e2e88a0f22.png",
-   "7efbb549d46e7f39b710.jpg",
+   "2f3a150cc804eaa6b9c9.png",
    "02a6c6e1cfdd67c0ba25.png",
-   "4fc2f041608a1981e960.jpg"
+   "4fc2f041608a1981e960.jpg",
+   "0123876e15572e5f9526.jpg",
+   "900a327de900e35debbe.jpg",
+   "bf51703db2958ee378e3.jpg",
+   "cc4456dffb018023bd2d.jpg",
+   "7d788ac1651d42f23e62.jpg",
+   "83445bcd879e664deac9.jpg",
+   "3d2aa99675fd82d2dd67.jpg",
+   "81b6a696976db0a3bfc2.jpg",
+   "7be4ccdb846dfa83552d.jpg"
   ],
   "morph_targets": 74
  },
@@ -67,7 +70,7 @@
   },
   {
    "kind": "eyebrows",
-   "name": "eyebrow002",
+   "name": "eyebrow006",
    "license": "CC0",
    "author": "makehuman_system",
    "pack": "makehuman_system_assets"
@@ -95,31 +98,10 @@
   },
   {
    "kind": "hair",
-   "name": "elvs_braided_rows",
-   "license": "CC-BY",
-   "author": "Elvaerwyn",
-   "pack": "hair02"
-  },
-  {
-   "kind": "clothes",
-   "name": "joepal_crude_t-shirt_female",
-   "license": "CC0",
-   "author": "Joel Palmius",
-   "pack": "shirts01"
-  },
-  {
-   "kind": "clothes",
-   "name": "toigo_wool_pants",
-   "license": "CC0",
-   "author": "MargaretToigo",
-   "pack": "pants01"
-  },
-  {
-   "kind": "clothes",
-   "name": "toigo_ankle_boots_female",
-   "license": "CC0",
-   "author": "MargaretToigo",
-   "pack": "shoes01"
+   "name": "hc_rows",
+   "license": "own",
+   "author": "",
+   "pack": "tools/kid_hair.py"
   }
  ],
  "license": "CC0 body (MPFB); asset licences listed per asset",
@@ -134,31 +116,44 @@
    "skin"
   ],
   "hair": [
-   "eyebrows:eyebrow002",
-   "hair:elvs_braided_rows"
+   "eyebrows:eyebrow006",
+   "hair:rows"
   ],
   "clothes": [
-   "clothes:joepal_crude_t-shirt_female",
-   "clothes:toigo_wool_pants"
+   "clothes:hc_linen_frock"
   ]
  },
  "tint_base": {
-  "skin": "#7E5747",
+  "skin": "#79594B",
   "hair": "#C8C8C8",
   "clothes": {
-   "clothes:joepal_crude_t-shirt_female": "#DCDCDC",
-   "clothes:toigo_wool_pants": "#DCDCDC"
+   "clothes:hc_linen_frock": "#DCDCDC"
   },
-  "skin_L": 40.7
+  "skin_L": 40.8
  },
  "tint_default": {
   "skin": "#6F4636",
   "hair": "#241B14",
   "clothes": {
-   "clothes:joepal_crude_t-shirt_female": "#5E6B3F",
-   "clothes:toigo_wool_pants": "#5B5446"
+   "clothes:hc_linen_frock": "#6E7B8B"
   }
  },
  "hip_m": 0.871,
- "head_m": 1.468
+ "head_m": 1.468,
+ "hangs": {
+  "clothes:hc_linen_stockings": "none",
+  "clothes:hc_linen_frock": "gown",
+  "clothes:hc_linen_apron": "apron",
+  "clothes:hc_leather_shoes": "none"
+ },
+ "front": {
+  "cut": {
+   "body": 18.8,
+   "worn": 17.1,
+   "out": 17.1
+  },
+  "body": 18.8,
+  "worn": 13.7,
+  "out": 13.7
+ }
 }

@@ -9,8 +9,8 @@
  },
  "movement": {
   "walk_speed": 1.1,
-  "stride": 1.0,
-  "lean": 0.0,
+  "stride": 1,
+  "lean": 0,
   "arm_swing": 1.1,
   "idle_sway": 0.9,
   "idle_clip": "idle_b"
@@ -19,35 +19,39 @@
  "lod": "kid-child-f-asian-winter.lod.glb",
  "portrait": null,
  "build": {
-  "hash": "91d6cddf8c9a409e",
+  "hash": "cb15a5bc3f742bd3",
   "spec": "people/kid-child-f-asian-winter.json",
   "mpfb": "2.0.17",
   "blender": "5.2.2 LTS",
-  "date": "2026-10-09",
-  "seconds": 10.1
+  "date": "2026-12-29",
+  "seconds": 67
  },
  "stats": {
   "height_m": 1.28,
-  "tris": 53526,
-  "lod_tris": 18083,
-  "geometry_bytes": 1081100,
-  "lod_bytes": 287448,
-  "texture_bytes": 5126482,
-  "texture_mb_gpu": 77.1,
+  "tris": 79333,
+  "lod_tris": 21146,
+  "geometry_bytes": 1435420,
+  "lod_bytes": 383268,
+  "texture_bytes": 3455774,
+  "texture_mb_gpu": 38.3,
   "textures": [
-   "3c7045ae7afd2d9107de.png",
-   "a8520823b1bb39b1278b.png",
-   "240f9512b4aa23e591c5.jpg",
-   "4dd190aeb6b16c62c635.jpg",
-   "e8f2e7213e28ac458a84.png",
    "07ba536049b81b4736a8.png",
    "8832d0bec37ebf4e44ee.png",
    "1732a45dbc439924ec3f.png",
-   "c0e725483ca2b704bd38.jpg",
-   "43291eea20d539736b6e.png",
-   "a1dec94110f6218282a9.jpg",
+   "f335769ab7173d80fc42.png",
    "02a6c6e1cfdd67c0ba25.png",
-   "4fc2f041608a1981e960.jpg"
+   "4fc2f041608a1981e960.jpg",
+   "0f3002823a88a66b7eff.jpg",
+   "37e195b720eba1b88e20.jpg",
+   "cbe11352bfefd4af02ab.jpg",
+   "d596a1623fa58bba447c.jpg",
+   "75668d9b7c7f2d310501.jpg",
+   "9c91ea94f59467c92f5a.jpg",
+   "a9e4789cf9b2d0e089d4.jpg",
+   "6f052047daacbd85facb.jpg",
+   "4eaaf1ae36c9984a71a2.jpg",
+   "71a3ea5b1cb28af45e7d.jpg",
+   "991c1e9df88f368045d8.jpg"
   ],
   "morph_targets": 74
  },
@@ -96,38 +100,10 @@
   },
   {
    "kind": "hair",
-   "name": "toigo_curled_under_bob_with_bangs",
-   "license": "CC0",
-   "author": "MargaretToigo",
-   "pack": "hair01"
-  },
-  {
-   "kind": "clothes",
-   "name": "elvs_crude_t-shirt_male",
-   "license": "CC0",
-   "author": "Elvaerwyn",
-   "pack": "shirts01"
-  },
-  {
-   "kind": "clothes",
-   "name": "punkduck_male_classic_jeans",
-   "license": "CC-BY",
-   "author": "punkduck",
-   "pack": "pants02"
-  },
-  {
-   "kind": "clothes",
-   "name": "punkduck_comfortable_sneakers",
-   "license": "CC-BY",
-   "author": "punkduck",
-   "pack": "shoes02"
-  },
-  {
-   "kind": "clothes",
-   "name": "punkduck_winter_coat",
-   "license": "CC-BY",
-   "author": "punkduck",
-   "pack": "dress03"
+   "name": "hc_plait",
+   "license": "own",
+   "author": "",
+   "pack": "tools/kid_hair.py"
   }
  ],
  "license": "CC0 body (MPFB); asset licences listed per asset",
@@ -145,36 +121,50 @@
   ],
   "hair": [
    "eyebrows:eyebrow001",
-   "hair:toigo_curled_under_bob_with_bangs"
+   "hair:plait"
   ],
   "clothes": [
-   "clothes:elvs_crude_t-shirt_male",
-   "clothes:punkduck_male_classic_jeans",
-   "clothes:punkduck_winter_coat"
+   "clothes:hc_linen_frock",
+   "clothes:hc_wool_coat_shawl"
   ]
  },
  "tint_base": {
-  "skin": "#EBBEA0",
+  "skin": "#EABEA9",
   "hair": "#C8C8C8",
   "clothes": {
-   "clothes:elvs_crude_t-shirt_male": "#DCDCDC",
-   "clothes:punkduck_male_classic_jeans": "#DCDCDC",
-   "clothes:punkduck_winter_coat": "#DCDCDC"
+   "clothes:hc_linen_frock": "#DCDCDC",
+   "clothes:hc_wool_coat_shawl": "#DCDCDC"
   },
-  "skin_L": 80.2
+  "skin_L": 80.3
  },
  "tint_default": {
-  "skin": null,
+  "skin": "#DDB592",
   "hair": "#1A1512",
   "clothes": {
-   "clothes:elvs_crude_t-shirt_male": "#6E7B8B",
-   "clothes:punkduck_male_classic_jeans": "#5B5446",
-   "clothes:punkduck_winter_coat": "#6B2F2F"
+   "clothes:hc_linen_frock": "#A8905E",
+   "clothes:hc_wool_coat_shawl": "#5E3E3A"
   }
  },
  "hip_m": 0.675,
  "head_m": 1.143,
+ "hangs": {
+  "clothes:hc_linen_stockings": "none",
+  "clothes:hc_linen_frock": "gown",
+  "clothes:hc_linen_apron": "apron",
+  "clothes:hc_leather_shoes": "none",
+  "clothes:hc_wool_coat_shawl": "none"
+ },
+ "front": {
+  "cut": {
+   "body": 11.4,
+   "worn": 12.2,
+   "out": 12.3
+  },
+  "body": 11.4,
+  "worn": 13.1,
+  "out": 10
+ },
  "over": [
-  "clothes:punkduck_winter_coat"
+  "clothes:hc_wool_coat_shawl"
  ]
 }

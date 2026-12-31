@@ -1,5 +1,5 @@
 {
- "k": 8,
+ "k": 14,
  "donors": [
   {
    "id": "anjali",
@@ -8,8 +8,8 @@
    "skin": "#8E6C5D",
    "hair": "#1A1512",
    "swatch": [
-    0.0085,
-    0.0021,
+    0.0152,
+    0.0037,
     0.0003
    ],
    "white": 0.0,
@@ -19,41 +19,50 @@
     "caucasian": 0.6
    },
    "z": [
-    -0.101,
-    0.439,
-    -1.138,
-    -0.435,
-    -2.089,
-    -0.618,
-    -0.562,
-    0.688
+    -0.064,
+    0.452,
+    -1.107,
+    -0.514,
+    -2.095,
+    -0.381,
+    -0.903,
+    0.646,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
    ],
    "clothes": {
-    "clothes:punkduck_lace_up_blouse": "#E2DCCB",
-    "clothes:elvs_ruffle_sleeve_peasant_blouse_1": "#E2DCCB",
-    "clothes:mindfront_f_dress_09": "#6F695C",
-    "clothes:dressupdoc_balletflat1": "#2E2A26"
+    "clothes:hc_linen_shift_stockings": "#E4DCC8",
+    "clothes:hc_wool_gown": "#32353E",
+    "clothes:dressupdoc_balletflat1": "#2A2420"
    },
    "height": 158,
    "own": {
-    "hair": "Hair_L_Straight",
+    "hair": "Hair_L_Plait",
     "length": "long",
     "texture": "straight"
    },
    "hairs": {
-    "Hair_M_Layered": {
+    "Hair_S_Chignon": {
      "length": "long",
      "texture": "straight"
     },
-    "Hair_M_BobBangs": {
+    "Hair_S_SideCoil": {
+     "length": "long",
+     "texture": "straight"
+    },
+    "Hair_S_CrownPlaits": {
+     "length": "long",
+     "texture": "straight"
+    },
+    "Hair_S_HighKnot": {
      "length": "long",
      "texture": "straight"
     },
     "Hair_S_LowPonytail": {
-     "length": "long",
-     "texture": "straight"
-    },
-    "Hair_S_Updo": {
      "length": "long",
      "texture": "straight"
     }
@@ -62,21 +71,22 @@
     "warm": {
      "warm": true,
      "tint_base": {
-      "clothes:punkduck_winter_coat": "#77705F",
-      "clothes:elvs_ruffle_sleeve_peasant_blouse_1": "#E2DCCB",
-      "clothes:mindfront_f_dress_09": "#6F695C",
-      "clothes:dressupdoc_balletflat1": "#2E2A26"
+      "clothes:hc_linen_shift_stockings": "#E4DCC8",
+      "clothes:hc_wool_gown": "#32353E",
+      "clothes:hc_wool_shawl": "#62382F",
+      "clothes:dressupdoc_balletflat1": "#2A2420"
      },
-     "words": "a long woollen coat"
+     "words": "a striped shawl"
     },
     "best": {
      "warm": false,
      "tint_base": {
-      "clothes:elvs_ruffle_sleeve_peasant_blouse_1": "#E2DCCB",
-      "clothes:mindfront_f_dress_09": "#2F3D5C",
-      "clothes:dressupdoc_balletflat1": "#2E2A26"
+      "clothes:hc_linen_shift_stockings": "#EDE8DA",
+      "clothes:hc_wool_gown": "#333E39",
+      "clothes:hc_linen_kerchief": "#A38554",
+      "clothes:dressupdoc_balletflat1": "#2A2420"
      },
-     "words": "a dark gown over a clean shift"
+     "words": "a pinned gown and a crossed kerchief"
     }
    }
   },
@@ -87,9 +97,9 @@
    "skin": "#CA9775",
    "hair": "#3B2A1E",
    "swatch": [
-    0.0331,
-    0.0123,
-    0.0021
+    0.0576,
+    0.0197,
+    0.0031
    ],
    "white": 0.0,
    "ancestry": {
@@ -98,40 +108,51 @@
     "caucasian": 0.8
    },
    "z": [
-    0.269,
-    0.781,
-    -0.46,
-    0.132,
-    -0.398,
-    -0.842,
-    0.056,
-    0.168
+    0.318,
+    0.789,
+    -0.441,
+    0.1,
+    -0.384,
+    -0.561,
+    0.128,
+    0.255,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
    ],
    "clothes": {
-    "clothes:elvs_ruffle_sleeve_peasant_blouse_1": "#E2DCCB",
-    "clothes:mindfront_f_dress_09": "#8C5140",
-    "clothes:toigo_flats": "#6B4F3A"
+    "clothes:hc_linen_shift_stockings": "#E4DCC8",
+    "clothes:hc_wool_gown": "#392C32",
+    "clothes:hc_linen_kerchief": "#EDE8DA",
+    "clothes:toigo_flats": "#2E2A26"
    },
    "height": 163,
    "own": {
-    "hair": "Hair_M_BobBangs",
+    "hair": "Hair_S_CrownPlaits",
     "length": "long",
     "texture": "straight"
    },
    "hairs": {
-    "Hair_L_Straight": {
+    "Hair_S_Chignon": {
      "length": "long",
      "texture": "straight"
     },
-    "Hair_M_Layered": {
+    "Hair_S_SideCoil": {
+     "length": "long",
+     "texture": "straight"
+    },
+    "Hair_L_Plait": {
+     "length": "long",
+     "texture": "straight"
+    },
+    "Hair_S_HighKnot": {
      "length": "long",
      "texture": "straight"
     },
     "Hair_S_LowPonytail": {
-     "length": "long",
-     "texture": "straight"
-    },
-    "Hair_S_Updo": {
      "length": "long",
      "texture": "straight"
     }
@@ -140,21 +161,22 @@
     "warm": {
      "warm": true,
      "tint_base": {
-      "clothes:punkduck_winter_coat": "#3B4560",
-      "clothes:elvs_ruffle_sleeve_peasant_blouse_1": "#E2DCCB",
-      "clothes:mindfront_f_dress_09": "#8C5140",
-      "clothes:toigo_flats": "#6B4F3A"
+      "clothes:hc_linen_shift_stockings": "#E4DCC8",
+      "clothes:hc_wool_gown": "#392C32",
+      "clothes:hc_wool_jacket": "#2F3237",
+      "clothes:toigo_flats": "#2E2A26"
      },
-     "words": "a long woollen coat"
+     "words": "a short double-breasted jacket"
     },
     "best": {
      "warm": false,
      "tint_base": {
-      "clothes:elvs_ruffle_sleeve_peasant_blouse_1": "#E2DCCB",
-      "clothes:mindfront_f_dress_09": "#2B2826",
+      "clothes:hc_linen_shift_stockings": "#EDE8DA",
+      "clothes:hc_wool_bodice": "#29282A",
+      "clothes:hc_wool_skirt": "#6A655E",
       "clothes:toigo_flats": "#2E2A26"
      },
-     "words": "a dark gown over a clean shift"
+     "words": "a close long-sleeved bodice and a full skirt"
     }
    }
   },
@@ -165,9 +187,9 @@
    "skin": "#CA8E68",
    "hair": "#1A1512",
    "swatch": [
-    0.0085,
-    0.0021,
-    0.0003
+    0.007,
+    0.0017,
+    0.0001
    ],
    "white": 0.0,
    "ancestry": {
@@ -176,37 +198,47 @@
     "caucasian": 0.0
    },
    "z": [
-    -2.559,
-    -0.187,
-    0.323,
-    -1.276,
-    1.017,
-    -0.115,
-    -0.23,
-    -0.021
+    -2.558,
+    0.015,
+    0.312,
+    -1.297,
+    1.018,
+    -0.178,
+    -0.057,
+    -0.025,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
    ],
    "clothes": {
-    "clothes:punkduck_lace_up_blouse": "#CFC6AE",
-    "clothes:elvs_ruffle_sleeve_peasant_blouse_1": "#E2DCCB",
-    "clothes:mindfront_f_dress_09": "#4E5540",
-    "clothes:toigo_ankle_boots_female": "#2E2A26"
+    "clothes:hc_linen_shift_stockings": "#6A655E",
+    "clothes:hc_wool_bodice": "#4B4E40",
+    "clothes:hc_wool_skirt": "#473B31",
+    "clothes:toigo_ankle_boots_female": "#3E2C1E"
    },
    "height": 165,
    "own": {
-    "hair": "Hair_S_Updo",
+    "hair": "Hair_S_HighKnot",
     "length": "long",
     "texture": "straight"
    },
    "hairs": {
-    "Hair_L_Straight": {
+    "Hair_S_Chignon": {
      "length": "long",
      "texture": "straight"
     },
-    "Hair_M_Layered": {
+    "Hair_S_SideCoil": {
      "length": "long",
      "texture": "straight"
     },
-    "Hair_M_BobBangs": {
+    "Hair_L_Plait": {
+     "length": "long",
+     "texture": "straight"
+    },
+    "Hair_S_CrownPlaits": {
      "length": "long",
      "texture": "straight"
     },
@@ -219,20 +251,21 @@
     "warm": {
      "warm": true,
      "tint_base": {
-      "clothes:mindfront_knitted_sweater_02": "#6B3A30",
-      "clothes:mindfront_f_dress_09": "#4E5540",
-      "clothes:toigo_ankle_boots_female": "#2E2A26"
+      "clothes:hc_linen_shift_stockings": "#6A655E",
+      "clothes:hc_wool_skirt": "#473B31",
+      "clothes:hc_wool_jacket": "#55524C",
+      "clothes:toigo_ankle_boots_female": "#3E2C1E"
      },
-     "words": "a knitted jersey over a skirt"
+     "words": "a long woollen coat"
     },
     "best": {
      "warm": false,
      "tint_base": {
-      "clothes:elvs_ruffle_sleeve_peasant_blouse_1": "#E2DCCB",
-      "clothes:mindfront_f_dress_09": "#2B2826",
-      "clothes:toigo_ankle_boots_female": "#2A2420"
+      "clothes:hc_linen_shift_stockings": "#EDE8DA",
+      "clothes:hc_wool_gown": "#3B4048",
+      "clothes:toigo_ankle_boots_female": "#3E2C1E"
      },
-     "words": "a dark gown over a clean shift"
+     "words": "a long-sleeved gown"
     }
    }
   },
@@ -243,9 +276,9 @@
    "skin": "#C2825D",
    "hair": "#2A2019",
    "swatch": [
-    0.0168,
-    0.0052,
-    0.0006
+    0.0363,
+    0.0093,
+    0.0011
    ],
    "white": 0.0,
    "ancestry": {
@@ -254,46 +287,52 @@
     "caucasian": 0.65
    },
    "z": [
-    0.559,
-    0.023,
-    0.359,
-    0.1,
-    0.054,
-    0.663,
-    1.052,
-    0.125
+    0.563,
+    -0.047,
+    0.397,
+    0.252,
+    -0.165,
+    0.371,
+    1.109,
+    0.033,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
    ],
    "clothes": {
-    "clothes:punkduck_lace_up_blouse": "#D8D0BC",
-    "clothes:elvs_ruffle_sleeve_peasant_blouse_1": "#E2DCCB",
-    "clothes:mindfront_f_dress_09": "#3B4560",
-    "clothes:elvs_ladies_apron": "#4A3628",
+    "clothes:hc_linen_shift_stockings": "#E4DCC8",
+    "clothes:hc_wool_bodice": "#2A2C31",
+    "clothes:hc_wool_skirt": "#54322B",
+    "clothes:hc_linen_apron": "#403A33",
     "clothes:toigo_ankle_boots_female": "#3A2A1E"
    },
    "height": 168,
    "own": {
-    "hair": "Hair_S_Pixie",
-    "length": "short",
+    "hair": "Hair_S_SideCoil",
+    "length": "long",
     "texture": "straight"
    },
    "hairs": {
-    "Hair_L_Straight": {
+    "Hair_S_Chignon": {
      "length": "long",
      "texture": "straight"
     },
-    "Hair_M_Layered": {
+    "Hair_L_Plait": {
      "length": "long",
      "texture": "straight"
     },
-    "Hair_M_BobBangs": {
+    "Hair_S_CrownPlaits": {
+     "length": "long",
+     "texture": "straight"
+    },
+    "Hair_S_HighKnot": {
      "length": "long",
      "texture": "straight"
     },
     "Hair_S_LowPonytail": {
-     "length": "long",
-     "texture": "straight"
-    },
-    "Hair_S_Updo": {
      "length": "long",
      "texture": "straight"
     }
@@ -302,9 +341,9 @@
     "plain": {
      "warm": false,
      "tint_base": {
-      "clothes:punkduck_lace_up_blouse": "#D8D0BC",
-      "clothes:elvs_ruffle_sleeve_peasant_blouse_1": "#E2DCCB",
-      "clothes:mindfront_f_dress_09": "#3B4560",
+      "clothes:hc_linen_shift_stockings": "#E4DCC8",
+      "clothes:hc_wool_bodice": "#2A2C31",
+      "clothes:hc_wool_skirt": "#54322B",
       "clothes:toigo_ankle_boots_female": "#3A2A1E"
      },
      "words": "everyday clothes"
@@ -312,21 +351,22 @@
     "warm": {
      "warm": true,
      "tint_base": {
-      "clothes:punkduck_winter_coat": "#4E5540",
-      "clothes:elvs_ruffle_sleeve_peasant_blouse_1": "#E2DCCB",
-      "clothes:mindfront_f_dress_09": "#3B4560",
+      "clothes:hc_linen_shift_stockings": "#E4DCC8",
+      "clothes:hc_wool_bodice": "#2A2C31",
+      "clothes:hc_wool_skirt": "#54322B",
+      "clothes:hc_wool_jacket": "#4F5346",
       "clothes:toigo_ankle_boots_female": "#3A2A1E"
      },
-     "words": "a long woollen coat"
+     "words": "a short wool jacket"
     },
     "best": {
      "warm": false,
      "tint_base": {
-      "clothes:elvs_ruffle_sleeve_peasant_blouse_1": "#E2DCCB",
-      "clothes:mindfront_f_dress_09": "#5E2F28",
-      "clothes:toigo_ankle_boots_female": "#2A2420"
+      "clothes:hc_linen_shift_stockings": "#EDE8DA",
+      "clothes:hc_wool_gown": "#57322C",
+      "clothes:toigo_ankle_boots_female": "#3A2A1E"
      },
-     "words": "a dark gown over a clean shift"
+     "words": "a laced gown"
     }
    }
   },
@@ -348,44 +388,50 @@
     "caucasian": 1.0
    },
    "z": [
-    0.388,
-    1.222,
-    0.003,
-    0.136,
-    0.887,
-    -0.292,
-    -2.015,
-    -0.92
+    0.484,
+    1.17,
+    0.03,
+    0.017,
+    1.003,
+    -0.359,
+    -1.989,
+    -1.059,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
    ],
    "clothes": {
-    "clothes:elvs_male_boho_top1": "#7D8760",
-    "clothes:elvs_male_trouser": "#5E4B3A",
-    "clothes:toigo_ankle_boots_male": "#3A2A1E"
+    "clothes:hc_wool_trousers": "#473B31",
+    "clothes:hc_linen_smock": "#C9BD9F",
+    "clothes:toigo_ankle_boots_male": "#44311F"
    },
    "height": 173,
    "own": {
-    "hair": "Hair_S_Casual",
+    "hair": "Hair_S_Parted",
     "length": "short",
     "texture": "straight"
    },
    "hairs": {
-    "Hair_S_SideSweptFringe": {
+    "Hair_S_SideComb": {
      "length": "short",
      "texture": "straight"
     },
-    "Hair_S_BrushCut": {
+    "Hair_S_Titus": {
      "length": "short",
      "texture": "straight"
     },
-    "Hair_S_SlickBack": {
+    "Hair_S_Crop": {
      "length": "short",
      "texture": "straight"
     },
-    "Hair_S_Messy": {
-     "length": "short",
+    "Hair_S_Queue": {
+     "length": "long",
      "texture": "straight"
     },
-    "Hair_S_SweptUp": {
+    "Hair_S_Receded": {
      "length": "short",
      "texture": "straight"
     }
@@ -394,20 +440,23 @@
     "warm": {
      "warm": true,
      "tint_base": {
-      "clothes:toigo_fisherman_sweater": "#CFC6AE",
-      "clothes:elvs_male_trouser": "#5E4B3A",
-      "clothes:toigo_ankle_boots_male": "#3A2A1E"
+      "clothes:hc_linen_shirt": "#E4DCC8",
+      "clothes:hc_wool_trousers": "#473B31",
+      "clothes:hc_wool_waistcoat": "#887C68",
+      "clothes:hc_wool_jacket": "#3F4136",
+      "clothes:toigo_ankle_boots_male": "#44311F"
      },
-     "words": "a knitted jersey"
+     "words": "a short wool jacket"
     },
     "best": {
      "warm": false,
      "tint_base": {
-      "clothes:elvs_male_shirt_untucked_bd1": "#E2DCCB",
-      "clothes:elvs_male_trouser": "#3A3632",
+      "clothes:hc_linen_shirt": "#EDE8DA",
+      "clothes:hc_wool_trousers": "#393633",
+      "clothes:hc_wool_waistcoat": "#462E38",
       "clothes:mindfront_shoes_monk_strap_male": "#1E1A16"
      },
-     "words": "a clean shirt and black trousers"
+     "words": "a double-breasted waistcoat and a clean shirt"
     }
    }
   },
@@ -429,40 +478,47 @@
     "caucasian": 0.0
    },
    "z": [
-    0.482,
-    -0.953,
-    -1.832,
-    -0.297,
-    1.331,
-    -1.218,
-    0.96,
-    0.561
+    0.403,
+    -0.982,
+    -1.848,
+    -0.291,
+    1.053,
+    -1.413,
+    0.999,
+    0.556,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
    ],
    "clothes": {
-    "clothes:elvs_male_boho_top1": "#CFC6AE",
-    "clothes:elvs_male_trouser": "#3F3A33",
-    "clothes:toigo_ankle_boots_male": "#3A2A1E"
+    "clothes:hc_linen_shirt": "#D9D2C0",
+    "clothes:hc_wool_trousers": "#887C68",
+    "clothes:hc_linen_neckcloth": "#6E332D",
+    "clothes:toigo_ankle_boots_male": "#33261C"
    },
    "height": 176,
    "own": {
-    "hair": "Hair_S_Coil",
+    "hair": "Hair_S_CoilClose",
     "length": "short",
     "texture": "coiled"
    },
    "hairs": {
-    "Hair_S_CurlyFade": {
+    "Hair_S_Coil": {
      "length": "short",
      "texture": "coiled"
     },
-    "Hair_S_AfroFade": {
+    "Hair_S_CoilCrop": {
      "length": "short",
      "texture": "coiled"
     },
-    "Hair_S_BrushCut": {
+    "Hair_S_SideComb": {
      "length": "short",
      "texture": "straight"
     },
-    "Hair_S_Casual": {
+    "Hair_S_Titus": {
      "length": "short",
      "texture": "straight"
     }
@@ -471,20 +527,25 @@
     "warm": {
      "warm": true,
      "tint_base": {
-      "clothes:toigo_fisherman_sweater": "#3B4560",
-      "clothes:elvs_male_trouser": "#3F3A33",
-      "clothes:toigo_ankle_boots_male": "#3A2A1E"
+      "clothes:hc_linen_shirt": "#D9D2C0",
+      "clothes:hc_wool_trousers": "#887C68",
+      "clothes:hc_linen_neckcloth": "#6E332D",
+      "clothes:hc_wool_waistcoat": "#382F28",
+      "clothes:hc_wool_jacket": "#2D3039",
+      "clothes:toigo_ankle_boots_male": "#33261C"
      },
-     "words": "a knitted jersey"
+     "words": "a seaman's jacket"
     },
     "best": {
      "warm": false,
      "tint_base": {
-      "clothes:elvs_male_shirt_untucked_bd1": "#E2DCCB",
-      "clothes:elvs_male_trouser": "#2B2826",
+      "clothes:hc_linen_shirt": "#EDE8DA",
+      "clothes:hc_wool_trousers": "#B5AB94",
+      "clothes:hc_linen_neckcloth": "#6E332D",
+      "clothes:hc_wool_waistcoat": "#2E3035",
       "clothes:mindfront_shoes_monk_strap_male": "#1E1A16"
      },
-     "words": "a clean shirt and black trousers"
+     "words": "a striped waistcoat and a clean shirt"
     }
    }
   },
@@ -506,45 +567,51 @@
     "caucasian": 1.0
    },
    "z": [
-    0.792,
-    1.37,
-    0.104,
-    -0.289,
-    0.655,
-    0.451,
-    1.306,
-    -1.378
+    0.92,
+    1.299,
+    0.07,
+    -0.258,
+    0.629,
+    0.394,
+    1.345,
+    -1.309,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
    ],
    "clothes": {
-    "clothes:elvs_ruffle_sleeve_peasant_blouse_1": "#E2DCCB",
-    "clothes:mindfront_f_dress_09": "#4F6480",
-    "clothes:elvs_ladies_apron": "#E2DACA",
-    "clothes:dressupdoc_balletflat1": "#6B4F3A"
+    "clothes:hc_linen_shift_stockings": "#E4DCC8",
+    "clothes:hc_wool_gown": "#4B4F52",
+    "clothes:hc_linen_apron": "#D6CDB9",
+    "clothes:dressupdoc_balletflat1": "#2E2A26"
    },
    "height": 164,
    "own": {
-    "hair": "Hair_S_UpdoBuns",
+    "hair": "Hair_S_Chignon",
     "length": "long",
     "texture": "straight"
    },
    "hairs": {
-    "Hair_L_Straight": {
+    "Hair_S_SideCoil": {
      "length": "long",
      "texture": "straight"
     },
-    "Hair_M_Layered": {
+    "Hair_L_Plait": {
      "length": "long",
      "texture": "straight"
     },
-    "Hair_M_BobBangs": {
+    "Hair_S_CrownPlaits": {
+     "length": "long",
+     "texture": "straight"
+    },
+    "Hair_S_HighKnot": {
      "length": "long",
      "texture": "straight"
     },
     "Hair_S_LowPonytail": {
-     "length": "long",
-     "texture": "straight"
-    },
-    "Hair_S_Updo": {
      "length": "long",
      "texture": "straight"
     }
@@ -553,29 +620,31 @@
     "plain": {
      "warm": false,
      "tint_base": {
-      "clothes:elvs_ruffle_sleeve_peasant_blouse_1": "#E2DCCB",
-      "clothes:mindfront_f_dress_09": "#4F6480",
-      "clothes:dressupdoc_balletflat1": "#6B4F3A"
+      "clothes:hc_linen_shift_stockings": "#E4DCC8",
+      "clothes:hc_wool_gown": "#4B4F52",
+      "clothes:dressupdoc_balletflat1": "#2E2A26"
      },
      "words": "everyday clothes"
     },
     "warm": {
      "warm": true,
      "tint_base": {
-      "clothes:mindfront_knitted_sweater_02": "#857660",
-      "clothes:mindfront_f_dress_09": "#4F6480",
-      "clothes:dressupdoc_balletflat1": "#6B4F3A"
+      "clothes:hc_linen_shift_stockings": "#E4DCC8",
+      "clothes:hc_wool_gown": "#4B4F52",
+      "clothes:hc_wool_shawl": "#6A6A65",
+      "clothes:dressupdoc_balletflat1": "#2E2A26"
      },
-     "words": "a knitted jersey over a skirt"
+     "words": "a woollen shawl"
     },
     "best": {
      "warm": false,
      "tint_base": {
-      "clothes:elvs_ruffle_sleeve_peasant_blouse_1": "#E2DCCB",
-      "clothes:mindfront_f_dress_09": "#2B2826",
+      "clothes:hc_linen_shift_stockings": "#EDE8DA",
+      "clothes:hc_wool_gown": "#2E2C2E",
+      "clothes:hc_linen_kerchief": "#EDE8DA",
       "clothes:dressupdoc_balletflat1": "#2E2A26"
      },
-     "words": "a dark gown over a clean shift"
+     "words": "a good gown and a crossed kerchief"
     }
    }
   },
@@ -597,64 +666,84 @@
     "caucasian": 0.0
    },
    "z": [
-    0.596,
-    -1.366,
-    -0.888,
-    0.378,
-    0.424,
-    2.007,
-    -1.25,
-    0.122
+    0.485,
+    -1.414,
+    -0.909,
+    0.417,
+    0.788,
+    1.985,
+    -1.113,
+    0.152,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
    ],
    "clothes": {
-    "clothes:punkduck_lace_up_blouse": "#B9A25E",
-    "clothes:elvs_ruffle_sleeve_peasant_blouse_1": "#E2DCCB",
-    "clothes:mindfront_f_dress_09": "#4A3D31",
-    "clothes:toigo_ankle_boots_female": "#3A2A1E"
+    "clothes:hc_linen_shift_stockings": "#E4DCC8",
+    "clothes:hc_wool_bodice": "#62382F",
+    "clothes:hc_wool_skirt": "#3F4136",
+    "clothes:hc_linen_kerchief": "#957541",
+    "clothes:hc_linen_apron": "#4A5057",
+    "clothes:toigo_ankle_boots_female": "#33261C"
    },
    "height": 170,
    "own": {
-    "hair": "Hair_S_AfroFade",
-    "length": "short",
+    "hair": "Hair_S_Rows",
+    "length": "long",
     "texture": "coiled"
    },
    "hairs": {
-    "Hair_L_AfroCurly": {
+    "Hair_M_Puff": {
      "length": "long",
      "texture": "coiled"
     },
-    "Hair_M_BobCurly": {
-     "length": "long",
+    "Hair_S_CoilClose": {
+     "length": "short",
      "texture": "coiled"
     },
-    "Hair_L_Straight": {
+    "Hair_S_Chignon": {
      "length": "long",
      "texture": "straight"
     },
-    "Hair_M_Layered": {
+    "Hair_L_Plait": {
      "length": "long",
      "texture": "straight"
     }
    },
    "dresses": {
+    "plain": {
+     "warm": false,
+     "tint_base": {
+      "clothes:hc_linen_shift_stockings": "#E4DCC8",
+      "clothes:hc_wool_bodice": "#62382F",
+      "clothes:hc_wool_skirt": "#3F4136",
+      "clothes:hc_linen_kerchief": "#957541",
+      "clothes:toigo_ankle_boots_female": "#33261C"
+     },
+     "words": "everyday clothes"
+    },
     "warm": {
      "warm": true,
      "tint_base": {
-      "clothes:punkduck_winter_coat": "#5E4B3A",
-      "clothes:elvs_ruffle_sleeve_peasant_blouse_1": "#E2DCCB",
-      "clothes:mindfront_f_dress_09": "#4A3D31",
-      "clothes:toigo_ankle_boots_female": "#3A2A1E"
+      "clothes:hc_linen_shift_stockings": "#E4DCC8",
+      "clothes:hc_wool_bodice": "#62382F",
+      "clothes:hc_wool_skirt": "#3F4136",
+      "clothes:hc_wool_shawl": "#473B31",
+      "clothes:toigo_ankle_boots_female": "#33261C"
      },
-     "words": "a long woollen coat"
+     "words": "a plaid shawl"
     },
     "best": {
      "warm": false,
      "tint_base": {
-      "clothes:elvs_ruffle_sleeve_peasant_blouse_1": "#E2DCCB",
-      "clothes:mindfront_f_dress_09": "#3E4636",
-      "clothes:toigo_ankle_boots_female": "#2A2420"
+      "clothes:hc_linen_shift_stockings": "#EDE8DA",
+      "clothes:hc_wool_gown": "#3F443A",
+      "clothes:toigo_ankle_boots_female": "#33261C"
      },
-     "words": "a dark gown over a clean shift"
+     "words": "a buttoned gown"
     }
    }
   },
@@ -676,67 +765,92 @@
     "caucasian": 0.15
    },
    "z": [
-    -1.492,
-    0.264,
-    -0.536,
-    2.206,
-    -0.646,
-    0.421,
-    0.569,
-    -0.646
+    -1.467,
+    0.413,
+    -0.554,
+    2.225,
+    -0.685,
+    0.359,
+    0.463,
+    -0.629,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
    ],
    "clothes": {
-    "clothes:elvs_male_shirt_untucked_bd1": "#DAD3C3",
-    "clothes:elvs_male_trouser": "#3A3632",
-    "clothes:mindfront_shoes_monk_strap_male": "#1E1A16"
+    "clothes:hc_linen_shirt_stockings": "#EDE8DA",
+    "clothes:hc_wool_breeches": "#42372E",
+    "clothes:hc_linen_neckcloth": "#EDE8DA",
+    "clothes:hc_wool_waistcoat": "#887C68",
+    "clothes:hc_linen_apron": "#E2DCCB",
+    "clothes:mindfront_shoes_monk_strap_male": "#2A2019"
    },
    "height": 169,
    "own": {
-    "hair": "Hair_S_BrushCut",
+    "hair": "Hair_S_Crop",
     "length": "short",
     "texture": "straight"
    },
    "hairs": {
-    "Hair_S_Casual": {
+    "Hair_S_SideComb": {
      "length": "short",
      "texture": "straight"
     },
-    "Hair_S_SideSweptFringe": {
+    "Hair_S_Parted": {
      "length": "short",
      "texture": "straight"
     },
-    "Hair_S_SlickBack": {
+    "Hair_S_Titus": {
      "length": "short",
      "texture": "straight"
     },
-    "Hair_S_Messy": {
-     "length": "short",
+    "Hair_S_Queue": {
+     "length": "long",
      "texture": "straight"
     },
-    "Hair_S_SweptUp": {
+    "Hair_S_Receded": {
      "length": "short",
      "texture": "straight"
     }
    },
    "dresses": {
+    "plain": {
+     "warm": false,
+     "tint_base": {
+      "clothes:hc_linen_shirt_stockings": "#EDE8DA",
+      "clothes:hc_wool_breeches": "#42372E",
+      "clothes:hc_linen_neckcloth": "#EDE8DA",
+      "clothes:hc_wool_waistcoat": "#887C68",
+      "clothes:mindfront_shoes_monk_strap_male": "#2A2019"
+     },
+     "words": "everyday clothes"
+    },
     "warm": {
      "warm": true,
      "tint_base": {
-      "clothes:punkduck_winter_coat": "#4A3D31",
-      "clothes:elvs_male_shirt_untucked_bd1": "#DAD3C3",
-      "clothes:elvs_male_trouser": "#3A3632",
-      "clothes:mindfront_shoes_monk_strap_male": "#1E1A16"
+      "clothes:hc_linen_shirt_stockings": "#8D887B",
+      "clothes:hc_wool_breeches": "#42372E",
+      "clothes:hc_linen_neckcloth": "#EDE8DA",
+      "clothes:hc_wool_waistcoat": "#887C68",
+      "clothes:hc_wool_jacket": "#584736",
+      "clothes:mindfront_shoes_monk_strap_male": "#2A2019"
      },
-     "words": "a long woollen coat"
+     "words": "a long wool coat with a standing collar"
     },
     "best": {
      "warm": false,
      "tint_base": {
-      "clothes:elvs_male_shirt_untucked_bd1": "#E2DCCB",
-      "clothes:elvs_male_trouser": "#2B2826",
-      "clothes:mindfront_shoes_monk_strap_male": "#1E1A16"
+      "clothes:hc_linen_shirt_stockings": "#EDE8DA",
+      "clothes:hc_wool_breeches": "#2E2C2B",
+      "clothes:hc_linen_neckcloth": "#D6CDB9",
+      "clothes:hc_wool_waistcoat": "#978660",
+      "clothes:hc_wool_jacket": "#4B362B",
+      "clothes:mindfront_shoes_monk_strap_male": "#2A2019"
      },
-     "words": "a clean shirt and black trousers"
+     "words": "a tailcoat and breeches"
     }
    }
   },
@@ -747,9 +861,9 @@
    "skin": "#B36C42",
    "hair": "#3B2A1E",
    "swatch": [
-    0.0331,
-    0.0123,
-    0.0021
+    0.0482,
+    0.0135,
+    0.0018
    ],
    "white": 0.0,
    "ancestry": {
@@ -758,64 +872,82 @@
     "caucasian": 0.55
    },
    "z": [
-    0.445,
-    -1.061,
-    1.7,
-    1.391,
     0.336,
-    -1.546,
-    -0.372,
-    0.296
+    -1.093,
+    1.678,
+    1.3,
+    0.21,
+    -1.629,
+    -0.51,
+    0.248,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
    ],
    "clothes": {
-    "clothes:elvs_ruffle_sleeve_peasant_blouse_1": "#D8D0BC",
-    "clothes:mindfront_f_dress_09": "#5E2F28",
-    "clothes:toigo_flats": "#2E2A26"
+    "clothes:hc_linen_shift_stockings": "#EDE8DA",
+    "clothes:hc_wool_bodice": "#77663E",
+    "clothes:hc_wool_skirt": "#2F3237",
+    "clothes:hc_linen_apron": "#D8CFBA",
+    "clothes:toigo_flats": "#3A2A20"
    },
    "height": 172,
    "own": {
-    "hair": "Hair_L_AfroCurly",
+    "hair": "Hair_M_Puff",
     "length": "long",
     "texture": "coiled"
    },
    "hairs": {
-    "Hair_M_BobCurly": {
+    "Hair_S_Rows": {
      "length": "long",
      "texture": "coiled"
     },
-    "Hair_S_AfroFade": {
+    "Hair_S_CoilClose": {
      "length": "short",
      "texture": "coiled"
     },
-    "Hair_L_Straight": {
+    "Hair_S_Chignon": {
      "length": "long",
      "texture": "straight"
     },
-    "Hair_M_Layered": {
+    "Hair_L_Plait": {
      "length": "long",
      "texture": "straight"
     }
    },
    "dresses": {
+    "plain": {
+     "warm": false,
+     "tint_base": {
+      "clothes:hc_linen_shift_stockings": "#EDE8DA",
+      "clothes:hc_wool_bodice": "#77663E",
+      "clothes:hc_wool_skirt": "#2F3237",
+      "clothes:toigo_flats": "#3A2A20"
+     },
+     "words": "everyday clothes"
+    },
     "warm": {
      "warm": true,
      "tint_base": {
-      "clothes:punkduck_winter_coat": "#857660",
-      "clothes:elvs_ruffle_sleeve_peasant_blouse_1": "#D8D0BC",
-      "clothes:mindfront_f_dress_09": "#5E2F28",
-      "clothes:toigo_flats": "#2E2A26"
+      "clothes:hc_linen_shift_stockings": "#E4DCC8",
+      "clothes:hc_wool_bodice": "#77663E",
+      "clothes:hc_wool_skirt": "#2F3237",
+      "clothes:hc_wool_jacket": "#522D28",
+      "clothes:toigo_flats": "#3A2A20"
      },
-     "words": "a long woollen coat"
+     "words": "a short wool jacket"
     },
     "best": {
      "warm": false,
      "tint_base": {
-      "clothes:punkduck_lace_up_blouse": "#E2DCCB",
-      "clothes:elvs_ruffle_sleeve_peasant_blouse_1": "#E2DCCB",
-      "clothes:mindfront_f_dress_09": "#2B2826",
-      "clothes:toigo_flats": "#2E2A26"
+      "clothes:hc_linen_shift_stockings": "#EDE8DA",
+      "clothes:hc_wool_gown": "#6A655E",
+      "clothes:toigo_flats": "#3A2A20"
      },
-     "words": "a clean blouse and a good skirt"
+     "words": "a striped gown"
     }
    }
   },
@@ -826,9 +958,9 @@
    "skin": "#EBB599",
    "hair": "#9C8155",
    "swatch": [
-    0.2457,
-    0.1616,
-    0.074
+    0.21,
+    0.108,
+    0.045
    ],
    "white": 0.0,
    "ancestry": {
@@ -837,44 +969,51 @@
     "caucasian": 1.0
    },
    "z": [
-    0.438,
-    0.751,
-    0.712,
-    -0.752,
-    -0.152,
-    0.153,
-    -0.469,
-    1.122
+    0.517,
+    0.698,
+    0.693,
+    -0.738,
+    -0.136,
+    0.087,
+    -0.274,
+    1.257,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
    ],
    "clothes": {
-    "clothes:elvs_male_shirt_untucked_bd1": "#E2DCCB",
-    "clothes:elvs_male_trouser": "#6F695C",
-    "clothes:mindfront_shoes_monk_strap_male": "#2A2420"
+    "clothes:hc_linen_shirt_stockings": "#EDE8DA",
+    "clothes:hc_wool_breeches": "#3D3F41",
+    "clothes:hc_wool_waistcoat": "#522D28",
+    "clothes:mindfront_shoes_monk_strap_male": "#1E1A16"
    },
    "height": 181,
    "own": {
-    "hair": "Hair_S_Messy",
+    "hair": "Hair_S_SideComb",
     "length": "short",
     "texture": "straight"
    },
    "hairs": {
-    "Hair_S_Casual": {
+    "Hair_S_Parted": {
      "length": "short",
      "texture": "straight"
     },
-    "Hair_S_SideSweptFringe": {
+    "Hair_S_Titus": {
      "length": "short",
      "texture": "straight"
     },
-    "Hair_S_BrushCut": {
+    "Hair_S_Crop": {
      "length": "short",
      "texture": "straight"
     },
-    "Hair_S_SlickBack": {
-     "length": "short",
+    "Hair_S_Queue": {
+     "length": "long",
      "texture": "straight"
     },
-    "Hair_S_SweptUp": {
+    "Hair_S_Receded": {
      "length": "short",
      "texture": "straight"
     }
@@ -883,20 +1022,24 @@
     "warm": {
      "warm": true,
      "tint_base": {
-      "clothes:toigo_fisherman_sweater": "#857660",
-      "clothes:elvs_male_trouser": "#6F695C",
-      "clothes:mindfront_shoes_monk_strap_male": "#2A2420"
+      "clothes:hc_linen_shirt_stockings": "#D9D0BC",
+      "clothes:hc_wool_breeches": "#3D3F41",
+      "clothes:hc_wool_waistcoat": "#522D28",
+      "clothes:hc_wool_jacket": "#2E3035",
+      "clothes:mindfront_shoes_monk_strap_male": "#1E1A16"
      },
-     "words": "a knitted jersey"
+     "words": "a long woollen coat"
     },
     "best": {
      "warm": false,
      "tint_base": {
-      "clothes:elvs_male_shirt_untucked_bd1": "#E2DCCB",
-      "clothes:elvs_male_trouser": "#2B2826",
+      "clothes:hc_linen_shirt_stockings": "#EDE8DA",
+      "clothes:hc_wool_breeches": "#887C68",
+      "clothes:hc_wool_waistcoat": "#CFC6B0",
+      "clothes:hc_wool_jacket": "#2A2C31",
       "clothes:mindfront_shoes_monk_strap_male": "#1E1A16"
      },
-     "words": "a clean shirt and black trousers"
+     "words": "a tailcoat, breeches and a waistcoat with brass buttons"
     }
    }
   },
@@ -907,9 +1050,9 @@
    "skin": "#B17149",
    "hair": "#2A2019",
    "swatch": [
-    0.0168,
-    0.0052,
-    0.0006
+    0.0273,
+    0.0078,
+    0.0008
    ],
    "white": 0.0,
    "ancestry": {
@@ -919,66 +1062,85 @@
    },
    "z": [
     -0.078,
-    0.203,
-    0.991,
-    -0.091,
-    -0.111,
-    1.029,
-    0.734,
-    1.62
+    0.204,
+    1.018,
+    0.0,
+    0.08,
+    1.153,
+    0.583,
+    1.566,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
    ],
    "clothes": {
-    "clothes:elvs_male_boho_top1": "#6F8098",
-    "clothes:elvs_male_trouser": "#4A3D31",
-    "clothes:toigo_ankle_boots_male": "#4A3627"
+    "clothes:hc_linen_shirt": "#E4DCC8",
+    "clothes:hc_wool_trousers": "#6C604F",
+    "clothes:hc_linen_apron": "#A6987F",
+    "clothes:toigo_ankle_boots_male": "#3A2A1E"
    },
    "height": 178,
    "own": {
-    "hair": "Hair_S_SweptUp",
+    "hair": "Hair_S_Titus",
     "length": "short",
     "texture": "straight"
    },
    "hairs": {
-    "Hair_S_Casual": {
+    "Hair_S_SideComb": {
      "length": "short",
      "texture": "straight"
     },
-    "Hair_S_SideSweptFringe": {
+    "Hair_S_Parted": {
      "length": "short",
      "texture": "straight"
     },
-    "Hair_S_BrushCut": {
+    "Hair_S_Crop": {
      "length": "short",
      "texture": "straight"
     },
-    "Hair_S_SlickBack": {
-     "length": "short",
+    "Hair_S_Queue": {
+     "length": "long",
      "texture": "straight"
     },
-    "Hair_S_Messy": {
+    "Hair_S_Receded": {
      "length": "short",
      "texture": "straight"
     }
    },
    "dresses": {
+    "plain": {
+     "warm": false,
+     "tint_base": {
+      "clothes:hc_linen_shirt": "#E4DCC8",
+      "clothes:hc_wool_trousers": "#6C604F",
+      "clothes:hc_wool_waistcoat": "#3B4048",
+      "clothes:toigo_ankle_boots_male": "#3A2A1E"
+     },
+     "words": "everyday clothes"
+    },
     "warm": {
      "warm": true,
      "tint_base": {
-      "clothes:punkduck_winter_coat": "#3B4560",
-      "clothes:elvs_male_shirt_untucked_bd1": "#6F8098",
-      "clothes:elvs_male_trouser": "#4A3D31",
-      "clothes:toigo_ankle_boots_male": "#4A3627"
+      "clothes:hc_linen_shirt": "#E4DCC8",
+      "clothes:hc_wool_trousers": "#6C604F",
+      "clothes:hc_wool_jacket": "#483D33",
+      "clothes:toigo_ankle_boots_male": "#3A2A1E"
      },
      "words": "a long woollen coat"
     },
     "best": {
      "warm": false,
      "tint_base": {
-      "clothes:elvs_male_shirt_untucked_bd1": "#E2DCCB",
-      "clothes:elvs_male_trouser": "#2B2826",
+      "clothes:hc_linen_shirt": "#EDE8DA",
+      "clothes:hc_wool_trousers": "#55524C",
+      "clothes:hc_wool_waistcoat": "#887C68",
+      "clothes:hc_wool_jacket": "#3C4238",
       "clothes:mindfront_shoes_monk_strap_male": "#1E1A16"
      },
-     "words": "a clean shirt and black trousers"
+     "words": "a tailcoat, a waistcoat and trousers"
     }
    }
   },
@@ -1000,40 +1162,47 @@
     "caucasian": 0.3
    },
    "z": [
-    0.262,
-    -1.488,
+    0.14,
+    -1.503,
     0.661,
-    -1.202,
-    -1.308,
-    -0.092,
-    0.221,
-    -1.738
+    -1.212,
+    -1.315,
+    0.173,
+    0.219,
+    -1.691,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
    ],
    "clothes": {
-    "clothes:elvs_male_boho_top1": "#D8D0BC",
-    "clothes:elvs_male_trouser": "#6B5A46",
-    "clothes:toigo_ankle_boots_male": "#2A2622"
+    "clothes:hc_linen_shirt": "#D8CDB4",
+    "clothes:hc_wool_trousers": "#55524C",
+    "clothes:hc_wool_waistcoat": "#837A6B",
+    "clothes:toigo_ankle_boots_male": "#2E2219"
    },
    "height": 188,
    "own": {
-    "hair": "Hair_S_CurlyFade",
+    "hair": "Hair_S_Coil",
     "length": "short",
     "texture": "coiled"
    },
    "hairs": {
-    "Hair_S_Coil": {
+    "Hair_S_CoilClose": {
      "length": "short",
      "texture": "coiled"
     },
-    "Hair_S_AfroFade": {
+    "Hair_S_CoilCrop": {
      "length": "short",
      "texture": "coiled"
     },
-    "Hair_S_BrushCut": {
+    "Hair_S_SideComb": {
      "length": "short",
      "texture": "straight"
     },
-    "Hair_S_Casual": {
+    "Hair_S_Titus": {
      "length": "short",
      "texture": "straight"
     }
@@ -1042,20 +1211,23 @@
     "warm": {
      "warm": true,
      "tint_base": {
-      "clothes:toigo_fisherman_sweater": "#6B3A30",
-      "clothes:elvs_male_trouser": "#6B5A46",
-      "clothes:toigo_ankle_boots_male": "#2A2622"
+      "clothes:hc_linen_shirt": "#3C444F",
+      "clothes:hc_wool_trousers": "#55524C",
+      "clothes:hc_wool_jacket": "#2F3237",
+      "clothes:toigo_ankle_boots_male": "#2E2219"
      },
-     "words": "a knitted jersey"
+     "words": "a double-breasted jacket"
     },
     "best": {
      "warm": false,
      "tint_base": {
-      "clothes:elvs_male_shirt_untucked_bd1": "#E2DCCB",
-      "clothes:elvs_male_trouser": "#2B2826",
+      "clothes:hc_linen_shirt": "#EDE8DA",
+      "clothes:hc_wool_trousers": "#393633",
+      "clothes:hc_wool_waistcoat": "#61322C",
+      "clothes:hc_wool_jacket": "#4B4C4D",
       "clothes:mindfront_shoes_monk_strap_male": "#1E1A16"
      },
-     "words": "a clean shirt and black trousers"
+     "words": "a tailcoat over a waistcoat"
     }
    }
   }

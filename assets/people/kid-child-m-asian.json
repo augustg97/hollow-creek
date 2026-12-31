@@ -9,8 +9,8 @@
  },
  "movement": {
   "walk_speed": 1.1,
-  "stride": 1.0,
-  "lean": 0.0,
+  "stride": 1,
+  "lean": 0,
   "arm_swing": 1.1,
   "idle_sway": 0.9,
   "idle_clip": "idle_c"
@@ -19,33 +19,35 @@
  "lod": "kid-child-m-asian.lod.glb",
  "portrait": "kid-child-m-asian.portrait.jpg",
  "build": {
-  "hash": "04f6d19e198b9bd6",
+  "hash": "f2f26247b32ea35b",
   "spec": "people/kid-child-m-asian.json",
   "mpfb": "2.0.17",
   "blender": "5.2.2 LTS",
-  "date": "2026-10-02",
-  "seconds": 12.0
+  "date": "2026-12-29",
+  "seconds": 59.4
  },
  "stats": {
   "height_m": 1.276,
-  "tris": 44828,
-  "lod_tris": 15476,
-  "geometry_bytes": 951116,
-  "lod_bytes": 251920,
-  "texture_bytes": 4752389,
-  "texture_mb_gpu": 66.5,
+  "tris": 71214,
+  "lod_tris": 18307,
+  "geometry_bytes": 1356236,
+  "lod_bytes": 347024,
+  "texture_bytes": 3360277,
+  "texture_mb_gpu": 32.4,
   "textures": [
-   "3c7045ae7afd2d9107de.png",
-   "3f6b29ddc0c3cd8aee40.png",
-   "240f9512b4aa23e591c5.jpg",
-   "4dd190aeb6b16c62c635.jpg",
-   "3035c894df3469171653.png",
+   "07ba536049b81b4736a8.png",
    "8832d0bec37ebf4e44ee.png",
    "1732a45dbc439924ec3f.png",
-   "150acd30cc32a6e85611.png",
-   "05ff6dbc3e4b15db5f79.jpg",
+   "a1f327e75a1cde3e78a8.png",
    "02a6c6e1cfdd67c0ba25.png",
-   "4fc2f041608a1981e960.jpg"
+   "4fc2f041608a1981e960.jpg",
+   "410d12a1bdd24447fe90.jpg",
+   "dd2cfe53e00cd904841e.jpg",
+   "e30e024245ee0cef8006.jpg",
+   "2b72d822f303a330496b.jpg",
+   "a4753065db5fe78a2606.jpg",
+   "b274a8c5b426e8c4d9b9.jpg",
+   "8961c1801870aea86706.jpg"
   ],
   "morph_targets": 74
  },
@@ -66,7 +68,7 @@
   },
   {
    "kind": "eyebrows",
-   "name": "eyebrow004",
+   "name": "eyebrow001",
    "license": "CC0",
    "author": "makehuman_system",
    "pack": "makehuman_system_assets"
@@ -94,31 +96,10 @@
   },
   {
    "kind": "hair",
-   "name": "short01",
-   "license": "CC0",
-   "author": "makehuman_system",
-   "pack": "makehuman_system_assets"
-  },
-  {
-   "kind": "clothes",
-   "name": "elvs_crude_t-shirt_male",
-   "license": "CC0",
-   "author": "Elvaerwyn",
-   "pack": "shirts01"
-  },
-  {
-   "kind": "clothes",
-   "name": "punkduck_male_classic_jeans",
-   "license": "CC-BY",
-   "author": "punkduck",
-   "pack": "pants02"
-  },
-  {
-   "kind": "clothes",
-   "name": "punkduck_comfortable_sneakers",
-   "license": "CC-BY",
-   "author": "punkduck",
-   "pack": "shoes02"
+   "name": "hc_parted",
+   "license": "own",
+   "author": "",
+   "pack": "tools/kid_hair.py"
   }
  ],
  "license": "CC0 body (MPFB); asset licences listed per asset",
@@ -132,29 +113,45 @@
   "skin": [
    "skin"
   ],
-  "hair": [],
+  "hair": [
+   "eyebrows:eyebrow001",
+   "hair:parted"
+  ],
   "clothes": [
-   "clothes:elvs_crude_t-shirt_male",
-   "clothes:punkduck_male_classic_jeans"
+   "clothes:hc_wool_trousers"
   ]
  },
  "tint_base": {
-  "skin": "#D6A88B",
-  "hair": "#1A1512",
+  "skin": "#D8A78E",
+  "hair": "#C8C8C8",
   "clothes": {
-   "clothes:elvs_crude_t-shirt_male": "#DCDCDC",
-   "clothes:punkduck_male_classic_jeans": "#DCDCDC"
+   "clothes:hc_linen_smock": "#B9A88A",
+   "clothes:hc_wool_trousers": "#DCDCDC"
   },
-  "skin_L": 72.3
+  "skin_L": 72.4
  },
  "tint_default": {
   "skin": null,
-  "hair": null,
+  "hair": "#1A1512",
   "clothes": {
-   "clothes:elvs_crude_t-shirt_male": "#8B9DAD",
-   "clothes:punkduck_male_classic_jeans": "#2F3A4F"
+   "clothes:hc_wool_trousers": "#2F3A4F"
   }
  },
  "hip_m": 0.659,
- "head_m": 1.147
+ "head_m": 1.147,
+ "hangs": {
+  "clothes:hc_wool_trousers": "none",
+  "clothes:hc_linen_smock": "smock",
+  "clothes:hc_leather_shoes": "none"
+ },
+ "front": {
+  "cut": {
+   "body": 16.2,
+   "worn": 14.4,
+   "out": 14.4
+  },
+  "body": 16.2,
+  "worn": 11.3,
+  "out": 11.3
+ }
 }

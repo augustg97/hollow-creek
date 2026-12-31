@@ -452,7 +452,7 @@
     {
       "name": "mh_hair:Hair_S_LowPonytail.base",
       "mimeType": "image/webp",
-      "uri": "textures/71346786c8100ab4b391.webp"
+      "uri": "textures/645d59f7c8ff4bdcc390.webp"
     },
     {
       "name": "mh_hair:Hair_S_LowPonytail.attribute",
@@ -489,35 +489,35 @@
           "lod": 0,
           "layout": "Card Compact (EHairTextureLayout::Layout2)",
           "colour": {
-            "melanin": 0.865,
+            "melanin": 0.88,
             "redness": 0.021,
             "whiteness": 0,
             "white_seed_below": 0,
             "white_share": 0,
             "fibre_linear": [
-              0.0086,
-              0.0021,
-              0.0002
+              0.0071,
+              0.0017,
+              0.0001
             ],
             "fibre_white_linear": [
-              0.1677,
-              0.1598,
-              0.1518
+              0.166,
+              0.1581,
+              0.1502
             ],
             "swatch_linear": [
-              0.0085,
-              0.0021,
-              0.0003
+              0.007,
+              0.0017,
+              0.0001
             ],
             "white_linear": [
-              0.1677,
-              0.1598,
-              0.1518
+              0.166,
+              0.1581,
+              0.1502
             ],
             "mean_linear": [
-              0.0085,
-              0.0021,
-              0.0003
+              0.007,
+              0.0017,
+              0.0001
             ],
             "white_model": "absorption",
             "swatch_white_linear": [

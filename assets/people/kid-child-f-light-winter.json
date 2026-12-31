@@ -9,8 +9,8 @@
  },
  "movement": {
   "walk_speed": 1.1,
-  "stride": 1.0,
-  "lean": 0.0,
+  "stride": 1,
+  "lean": 0,
   "arm_swing": 1.1,
   "idle_sway": 0.9,
   "idle_clip": "idle_a"
@@ -19,34 +19,41 @@
  "lod": "kid-child-f-light-winter.lod.glb",
  "portrait": null,
  "build": {
-  "hash": "6f618918375b5632",
+  "hash": "bfca6f9b9b39f765",
   "spec": "people/kid-child-f-light-winter.json",
   "mpfb": "2.0.17",
   "blender": "5.2.2 LTS",
-  "date": "2026-10-09",
-  "seconds": 8.4
+  "date": "2026-12-29",
+  "seconds": 67.2
  },
  "stats": {
   "height_m": 1.301,
-  "tris": 52168,
-  "lod_tris": 17678,
-  "geometry_bytes": 1055984,
-  "lod_bytes": 289200,
-  "texture_bytes": 6276051,
-  "texture_mb_gpu": 71.8,
+  "tris": 81866,
+  "lod_tris": 21801,
+  "geometry_bytes": 1529344,
+  "lod_bytes": 409716,
+  "texture_bytes": 3461701,
+  "texture_mb_gpu": 35.9,
   "textures": [
-   "31a1f44d3077ae526800.png",
-   "b9989e6a87bbffd5703f.png",
-   "3c7045ae7afd2d9107de.png",
-   "3f6b29ddc0c3cd8aee40.png",
-   "e8f2e7213e28ac458a84.png",
-   "a50dbe62e13fa3d3230b.png",
+   "07ba536049b81b4736a8.png",
    "8832d0bec37ebf4e44ee.png",
    "786fc56cdb4d5fd8520f.png",
-   "aa3d28f90af771cbd3d6.png",
-   "0a5264dc85b73629008b.jpg",
+   "f335769ab7173d80fc42.png",
    "02a6c6e1cfdd67c0ba25.png",
-   "4fc2f041608a1981e960.jpg"
+   "4fc2f041608a1981e960.jpg",
+   "373e2244227c2f32e98d.jpg",
+   "5bbcd251994c6d091328.jpg",
+   "8dd67e555ad8f055fd39.jpg",
+   "cca417df161bfedce8c2.jpg",
+   "30db271167e3a12268de.jpg",
+   "29594317139584f10c41.jpg",
+   "8f076f3082fd20090c80.jpg",
+   "cd1be6d7d1a7e3c5768b.jpg",
+   "0f5a71d112efc23629aa.jpg",
+   "83a0392c356b0e126a61.jpg",
+   "e8206837c977ee3ded68.jpg",
+   "f7e9ae485eb385fa14bc.jpg",
+   "ae2d11beaad65a17f119.jpg"
   ],
   "morph_targets": 74
  },
@@ -67,7 +74,7 @@
   },
   {
    "kind": "eyebrows",
-   "name": "eyebrow011",
+   "name": "eyebrow001",
    "license": "CC0",
    "author": "makehuman_system",
    "pack": "makehuman_system_assets"
@@ -95,38 +102,10 @@
   },
   {
    "kind": "hair",
-   "name": "ponytail01",
-   "license": "CC0",
-   "author": "makehuman_system",
-   "pack": "makehuman_system_assets"
-  },
-  {
-   "kind": "clothes",
-   "name": "elvs_crude_t-shirt_male",
-   "license": "CC0",
-   "author": "Elvaerwyn",
-   "pack": "shirts01"
-  },
-  {
-   "kind": "clothes",
-   "name": "cortu_cargo_pants",
-   "license": "CC0",
-   "author": "Cortu",
-   "pack": "pants01"
-  },
-  {
-   "kind": "clothes",
-   "name": "punkduck_comfortable_sneakers",
-   "license": "CC-BY",
-   "author": "punkduck",
-   "pack": "shoes02"
-  },
-  {
-   "kind": "clothes",
-   "name": "punkduck_winter_coat",
-   "license": "CC-BY",
-   "author": "punkduck",
-   "pack": "dress03"
+   "name": "hc_plaits",
+   "license": "own",
+   "author": "",
+   "pack": "tools/kid_hair.py"
   }
  ],
  "license": "CC0 body (MPFB); asset licences listed per asset",
@@ -143,37 +122,52 @@
    "skin"
   ],
   "hair": [
-   "eyebrows:eyebrow011",
-   "hair:ponytail01"
+   "eyebrows:eyebrow001",
+   "hair:plaits"
   ],
   "clothes": [
-   "clothes:cortu_cargo_pants",
-   "clothes:elvs_crude_t-shirt_male",
-   "clothes:punkduck_winter_coat"
+   "clothes:hc_linen_frock",
+   "clothes:hc_wool_coat_shawl"
   ]
  },
  "tint_base": {
-  "skin": "#E6C1A7",
+  "skin": "#E4C0AB",
   "hair": "#C8C8C8",
   "clothes": {
-   "clothes:cortu_cargo_pants": "#DCDCDC",
-   "clothes:elvs_crude_t-shirt_male": "#DCDCDC",
-   "clothes:punkduck_winter_coat": "#DCDCDC"
+   "clothes:hc_linen_frock": "#DCDCDC",
+   "clothes:hc_wool_coat_shawl": "#DCDCDC"
   },
-  "skin_L": 80.6
+  "skin_L": 80.3
  },
  "tint_default": {
   "skin": "#E2B598",
   "hair": "#7A5A3A",
   "clothes": {
-   "clothes:elvs_crude_t-shirt_male": "#A34A3A",
-   "clothes:cortu_cargo_pants": "#4A4E57",
-   "clothes:punkduck_winter_coat": "#46546A"
+   "clothes:hc_linen_frock": "#5A6F6C",
+   "clothes:hc_wool_coat_shawl": "#4C5663"
   }
  },
  "hip_m": 0.688,
  "head_m": 1.157,
+ "hangs": {
+  "clothes:hc_linen_stockings": "none",
+  "clothes:hc_linen_frock": "gown",
+  "clothes:hc_linen_kerchief": "none",
+  "clothes:hc_linen_apron": "apron",
+  "clothes:hc_leather_shoes": "none",
+  "clothes:hc_wool_coat_shawl": "none"
+ },
+ "front": {
+  "cut": {
+   "body": 12.1,
+   "worn": 10.4,
+   "out": 12.6
+  },
+  "body": 12.1,
+  "worn": 13.3,
+  "out": 9.6
+ },
  "over": [
-  "clothes:punkduck_winter_coat"
+  "clothes:hc_wool_coat_shawl"
  ]
 }

@@ -17,33 +17,39 @@
  },
  "gltf": "kid-grown-f-asian.gltf",
  "lod": "kid-grown-f-asian.lod.glb",
- "portrait": null,
+ "portrait": "kid-grown-f-asian.portrait.jpg",
  "build": {
-  "hash": "755ed2c878f15b50",
+  "hash": "d4bdc60c5e37a10a",
   "spec": "people/kid-grown-f-asian.json",
   "mpfb": "2.0.17",
   "blender": "5.2.2 LTS",
-  "date": "2026-10-07",
-  "seconds": 9.3
+  "date": "2026-12-29",
+  "seconds": 42.2
  },
  "stats": {
   "height_m": 1.613,
-  "tris": 43974,
-  "lod_tris": 15220,
-  "geometry_bytes": 912944,
-  "lod_bytes": 246236,
-  "texture_bytes": 3717613,
-  "texture_mb_gpu": 66.5,
+  "tris": 77061,
+  "lod_tris": 17341,
+  "geometry_bytes": 1451932,
+  "lod_bytes": 333144,
+  "texture_bytes": 3701959,
+  "texture_mb_gpu": 60.2,
   "textures": [
-   "f5bbe3fb6e16e54c3be1.jpg",
-   "7579bf376d2dd818fae2.jpg",
-   "a1a6dbca2a7dfbdf3df5.jpg",
-   "df7e7692493c92efeb79.png",
-   "42ce72d9db25c80319f6.png",
+   "434aff11ff540d7d71d7.jpg",
+   "b85d1b8c21c47db5861f.jpg",
+   "ef4f9aae698d7242cdb5.jpg",
+   "2c2a9b5c853e5c950a34.jpg",
+   "a0d3437b8f94881567b0.jpg",
+   "45a3332e4b646858a584.jpg",
+   "0039529a28288a9525be.jpg",
+   "903e0fbb97b901183226.jpg",
+   "4f65adcf220819688344.jpg",
+   "fecd67729bfaef567cc5.jpg",
+   "07ba536049b81b4736a8.png",
    "8832d0bec37ebf4e44ee.png",
    "786fc56cdb4d5fd8520f.png",
-   "aa3d28f90af771cbd3d6.png",
-   "ac6a6235871b605571a1.jpg",
+   "f335769ab7173d80fc42.png",
+   "01721ad086e1c002ad2e.jpg",
    "02a6c6e1cfdd67c0ba25.png",
    "4fc2f041608a1981e960.jpg"
   ],
@@ -66,7 +72,7 @@
   },
   {
    "kind": "eyebrows",
-   "name": "eyebrow004",
+   "name": "eyebrow001",
    "license": "CC0",
    "author": "makehuman_system",
    "pack": "makehuman_system_assets"
@@ -94,31 +100,10 @@
   },
   {
    "kind": "hair",
-   "name": "ponytail01",
-   "license": "CC0",
-   "author": "makehuman_system",
-   "pack": "makehuman_system_assets"
-  },
-  {
-   "kind": "clothes",
-   "name": "joepal_crude_t-shirt_female",
-   "license": "CC0",
-   "author": "Joel Palmius",
-   "pack": "shirts01"
-  },
-  {
-   "kind": "clothes",
-   "name": "toigo_wool_pants",
-   "license": "CC0",
-   "author": "MargaretToigo",
-   "pack": "pants01"
-  },
-  {
-   "kind": "clothes",
-   "name": "toigo_ankle_boots_female",
-   "license": "CC0",
-   "author": "MargaretToigo",
-   "pack": "shoes01"
+   "name": "hc_knot",
+   "license": "own",
+   "author": "",
+   "pack": "tools/kid_hair.py"
   }
  ],
  "license": "CC0 body (MPFB); asset licences listed per asset",
@@ -133,31 +118,35 @@
    "skin"
   ],
   "hair": [
-   "eyebrows:eyebrow004",
-   "hair:ponytail01"
+   "eyebrows:eyebrow001",
+   "hair:knot"
   ],
   "clothes": [
-   "clothes:joepal_crude_t-shirt_female",
-   "clothes:toigo_wool_pants"
+   "clothes:hc_wool_gown"
   ]
  },
  "tint_base": {
-  "skin": "#EBBEA0",
+  "skin": "#EABEA9",
   "hair": "#C8C8C8",
   "clothes": {
-   "clothes:joepal_crude_t-shirt_female": "#DCDCDC",
-   "clothes:toigo_wool_pants": "#DCDCDC"
+   "clothes:hc_wool_gown": "#DCDCDC"
   },
-  "skin_L": 80.2
+  "skin_L": 80.3
  },
  "tint_default": {
-  "skin": null,
+  "skin": "#D8AE8A",
   "hair": "#2A2019",
   "clothes": {
-   "clothes:joepal_crude_t-shirt_female": "#4A706B",
-   "clothes:toigo_wool_pants": "#2F3A4F"
+   "clothes:hc_wool_gown": "#64423F"
   }
  },
  "hip_m": 0.851,
- "head_m": 1.462
+ "head_m": 1.462,
+ "hangs": {
+  "clothes:hc_linen_stockings": "none",
+  "clothes:hc_wool_gown": "gown",
+  "clothes:hc_linen_kerchief": "none",
+  "clothes:hc_linen_apron": "none",
+  "clothes:hc_leather_shoes": "none"
+ }
 }

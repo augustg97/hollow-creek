@@ -19,26 +19,26 @@
  "lod": "joost.lod.glb",
  "rig": "metahuman",
  "build": {
-  "head": "/Users/augustgweon/Sims/hollow-creek/.cache/mh/joost/mh/dna/joost_Head.dna",
-  "body": "/Users/augustgweon/Sims/hollow-creek/.cache/mh/joost/mh/dna/joost_Body.dna",
+  "head": ".cache/mh/joost/mh/dna/joost_Head.dna",
+  "body": ".cache/mh/joost/mh/dna/joost_Body.dna",
   "head_lod": 1,
   "body_lod": 0,
-  "date": "2026-10-12",
-  "seconds": 514.1,
-  "textures": "/Users/augustgweon/Sims/hollow-creek/.cache/mh/joost/maps",
+  "date": "2026-12-30",
+  "seconds": 188.7,
+  "textures": ".cache/mh/joost/maps",
   "maps": {
-   "made": "2026-10-07 21:02:32",
+   "made": "2026-12-29 11:38:24",
    "exported": "2026-10-07 21:02:12",
    "freshness": "fresh"
   },
-  "grooms": "/Users/augustgweon/Sims/hollow-creek/.cache/mh/joost/mh",
+  "grooms": ".cache/mh/joost/mh",
   "outfit": "joost",
-  "posed": "/Users/augustgweon/Sims/hollow-creek/.cache/mh/joost/target/joost_posed.dna"
+  "posed": ".cache/mh/joost/target/joost_posed.dna"
  },
  "stats": {
   "head_joint_m": 1.566,
-  "tris": 120651,
-  "lod_tris": 14537,
+  "tris": 123897,
+  "lod_tris": 22815,
   "gltf": "joost.gltf",
   "textures": {
    "materials": [
@@ -51,11 +51,27 @@
    "skin_tone": "character (MetaHuman skin model)",
    "face_albedo": "synthesized"
   },
-  "textureBytes": 9423161,
-  "textureMemoryMB": 128.7,
+  "textureBytes": 10344358,
+  "textureMemoryMB": 133.3,
+  "simplified": {
+   "clothes:hc_linen_smock": [
+    33807,
+    17183
+   ]
+  },
   "lod": "joost.lod.glb",
-  "lodBytes": 311316,
-  "geometryBytes": 5341328,
+  "lodBytes": 401348,
+  "geometryBytes": 5745356,
+  "simplified_lod": {
+   "clothes:hc_wool_trousers": [
+    11320,
+    1918
+   ],
+   "clothes:hc_linen_smock": [
+    20507,
+    8099
+   ]
+  },
   "refit_cm": {
    "hand_l": 9.76,
    "foot_l": 6.51,
@@ -96,84 +112,120 @@
   },
   "reframe_deg_max": 40.1,
   "grooms": {
-   "Hair_S_Casual": {
+   "Hair_S_Parted": {
     "full": {
      "lod": 0,
      "head": "SKM_Groom_Head_Legacy02",
-     "tris": 32592,
+     "tris": 33144,
      "bound_cm": [
-      0.57,
-      2.4,
-      3.97
+      0.52,
+      2.05,
+      3.64
      ],
      "root_offset_cm": {
       "groom_head": [
-       -0.157,
-       -0.007,
-       0.611
+       0.061,
+       0.082,
+       0.644
       ],
       "rendered": [
-       -0.151,
-       0.008,
-       0.619
+       0.071,
+       0.102,
+       0.654
       ]
      },
      "offset_change_mm": [
-      -0.14,
-      0.04,
-      0.42
+      -0.13,
+      0.05,
+      0.43
      ],
-     "pushed": 118
+     "pushed": 12
     },
     "distant": {
-     "lod": 4,
+     "lod": 1,
      "head": "SKM_Groom_Head_Legacy02",
-     "tris": 3680,
+     "tris": 3690,
      "bound_cm": [
       0.6,
-      2.44,
-      3.82
+      2.11,
+      3.67
      ],
      "root_offset_cm": {
       "groom_head": [
-       -0.245,
-       -0.02,
-       0.024
+       0.076,
+       0.08,
+       0.225
       ],
       "rendered": [
-       -0.238,
-       -0.015,
-       0.035
+       0.077,
+       0.09,
+       0.243
       ]
      },
      "offset_change_mm": [
       -0.15,
       0.06,
-      0.43
+      0.42
      ],
-     "pushed": 24
+     "pushed": 1
     }
    },
-   "Eyebrows_M_Natural": {
+   "Eyebrows_M_Thick": {
     "full": {
      "lod": 0,
      "head": "SKM_Groom_Head_Legacy01",
-     "tris": 2570,
+     "tris": 2448,
      "bound_cm": [
-      0.04,
-      0.13,
-      0.24
+      0.1,
+      0.24,
+      0.35
      ],
      "root_offset_cm": {
-      "groom_head": null,
-      "rendered": null
+      "groom_head": [
+       0.022,
+       0.05,
+       0.184
+      ],
+      "rendered": [
+       0.029,
+       0.059,
+       0.19
+      ]
      },
      "offset_change_mm": [
       -0.01,
-      0.04,
-      0.16
+      0.07,
+      0.19
      ],
-     "pushed": 9
+     "pushed": 49
+    },
+    "distant": {
+     "lod": 0,
+     "head": "SKM_Groom_Head_Legacy01",
+     "tris": 2448,
+     "bound_cm": [
+      0.1,
+      0.24,
+      0.35
+     ],
+     "root_offset_cm": {
+      "groom_head": [
+       0.022,
+       0.05,
+       0.184
+      ],
+      "rendered": [
+       0.029,
+       0.059,
+       0.19
+      ]
+     },
+     "offset_change_mm": [
+      -0.01,
+      0.07,
+      0.19
+     ],
+     "pushed": 49
     }
    }
   },
@@ -187,207 +239,108 @@
   ],
   "outfit": {
    "seam_gap": {
-    "mean_cm": 0.0,
-    "max_cm": 0.0,
+    "mean_cm": 0.01,
+    "max_cm": 0.08,
     "offset_cm": [
      -0.0,
      -0.0,
-     -0.0
+     0.0
     ]
    },
    "clothes_bind": "all",
-   "smoothed": {
-    "clothes:elvs_male_boho_top1": {
-     "tris": [
-      3422,
-      13688
-     ],
-     "median_edge_cm": 2.68,
-     "hard": 0,
-     "capped": 99,
-     "hem_edges": 122,
-     "max_mm": 4.5,
-     "hem_points_relaxed": 116
-    },
-    "clothes:elvs_male_trouser": {
-     "tris": [
-      3540,
-      14160
-     ],
-     "median_edge_cm": 2.65,
-     "hard": 0,
-     "capped": 92,
-     "hem_edges": 112,
-     "max_mm": 4.5,
-     "hem_points_relaxed": 42
-    }
-   },
-   "bridged": {
-    "clothes:elvs_male_boho_top1": {
-     "moved_share": 0.519,
-     "p95_mm": 9.1,
-     "max_mm": 20.3,
-     "capped": 347
-    },
-    "clothes:elvs_male_trouser": {
-     "moved_share": 0.539,
-     "p95_mm": 11.7,
-     "max_mm": 27.0,
-     "capped": 2249
-    }
-   },
-   "drape_sim": {
-    "clothes:elvs_male_boho_top1": {
-     "parts": [
-      {
-       "verts": 26086,
-       "held": 1514,
-       "beneath": 1,
-       "seconds": 48.5
-      }
-     ],
-     "relief_p5_p95_mm": [
-      -2.5,
-      2.4
-     ],
-     "outline_p5_p95_mm": [
-      -3.0,
-      4.1
-     ],
-     "capped": 11
-    },
-    "clothes:elvs_male_trouser": {
-     "parts": [
-      {
-       "verts": 28542,
-       "held": 11758,
-       "beneath": 0,
-       "seconds": 49.5
-      }
-     ],
-     "relief_p5_p95_mm": [
-      -3.5,
-      3.3
-     ],
-     "outline_p5_p95_mm": [
-      -3.0,
-      2.9
-     ],
-     "capped": 13
-    }
-   },
-   "beneath": {
-    "clothes:elvs_male_trouser": {
-     "tris": [
-      14160,
-      11343
-     ],
-     "drawn_in": 38,
-     "drawn_mm_max": 1.5
-    }
-   },
-   "shod_mpfb_mask": 274,
-   "hidden_full": {
-    "faces": 19843,
-    "of": 30408
-   },
-   "lod_reshaped": {
-    "clothes:elvs_male_boho_top1": {
-     "p95_mm": 8.9,
-     "max_mm": 24.1
-    },
-    "clothes:elvs_male_trouser": {
-     "p95_mm": 12.7,
-     "max_mm": 25.9
-    }
-   },
-   "beneath_lod": {
-    "clothes:elvs_male_trouser": {
-     "tris": [
-      1062,
-      1062
-     ],
-     "drawn_in": 6,
-     "drawn_mm_max": 2.9
-    }
-   },
-   "hidden_lod": {
-    "faces": 2188,
-    "of": 3364
-   },
-   "hidden_lod_head": {
-    "faces": 123,
-    "of": 2572
-   },
    "tucked": {
     "full": {
-     "verts": 21,
-     "max_mm": 0.7,
-     "median_mm": 0.3
+     "verts": 19,
+     "max_mm": 1.8,
+     "median_mm": 0.8
     },
     "lod": {
-     "verts": 5,
-     "max_mm": 3.3,
-     "median_mm": 1.0
+     "verts": 207,
+     "max_mm": 10.8,
+     "median_mm": 4.1
     }
    },
-   "garments": {
-    "clothes:elvs_male_boho_top1": {
-     "tris": 3422,
-     "pushed": 0,
-     "moved_cm": 10.7
-    },
-    "clothes:elvs_male_trouser": {
-     "tris": 3540,
-     "pushed": 0,
-     "moved_cm": 8.0
-    },
-    "clothes:toigo_ankle_boots_male": {
-     "tris": 4120,
-     "pushed": 0,
-     "moved_cm": 7.4
-    }
-   }
+   "garments": {}
   },
   "skin_light": {
    "sky_p5_p50_p95": [
     0.0,
-    0.715,
-    0.979
+    0.678,
+    0.974
    ],
    "bent_tilt_deg_p50_p95": [
-    5.1,
-    61.6
+    5.5,
+    60.5
    ],
    "cone_deg_p5_p50": [
     0.0,
     75.3
    ],
-   "thin_under_6mm": 0.0611,
-   "occluder_points": 4537648
+   "thin_under_6mm": 0.0606,
+   "occluder_points": 5790101
   },
   "detail": {
    "hair_light": {
-    "visibility_p5_p25_p50_p75_p95": {
-     "mh_hair:Hair_S_SweptUp": [
-      0.005,
-      0.091,
-      0.532,
-      0.84,
-      0.986
-     ]
-    },
-    "seconds": 5.0
+    "skipped": "no hair cards"
    },
    "cloth_light": {
-    "skipped": "no textured garments"
+    "garments": {
+     "clothes:mindfront_shoes_monk_strap_male": {
+      "visibility_p5_p25_p50_p75": [
+       0.483,
+       0.791,
+       0.887,
+       0.941
+      ],
+      "contact_p5_p25_p50": [
+       0.809,
+       0.883,
+       0.93
+      ],
+      "px": 512,
+      "fabric": "leather",
+      "own_normal": true,
+      "hems": {
+       "ankle": 458
+      },
+      "seam_edges": 864,
+      "slope_p50_p95": [
+       0.02,
+       0.112
+      ],
+      "seconds": 2.3,
+      "base_px": 512
+     }
+    },
+    "seconds": 3.8
    },
-   "weave": {}
+   "weave": {
+    "clothes:hc_linen_shirt": {
+     "kind": "canvas:hc_linen_shirt:in",
+     "scale": 1.0,
+     "metres_per_uv": 1.1432
+    },
+    "clothes:hc_wool_trousers": {
+     "kind": "wool:hc_wool_trousers:in",
+     "scale": 1.0,
+     "metres_per_uv": 1.7777
+    },
+    "clothes:hc_wool_waistcoat": {
+     "kind": "wool:hc_wool_waistcoat:in",
+     "scale": 1.0,
+     "metres_per_uv": 1.0531
+    },
+    "clothes:mindfront_shoes_monk_strap_male": {
+     "kind": "leather:mindfront_shoes_monk_strap_male",
+     "scale": 1.0,
+     "metres_per_uv": 0.5526
+    }
+   }
   }
  },
  "wardrobe": {
   "own": {
-   "hair": "Hair_S_Casual",
+   "hair": "Hair_S_Parted",
    "dress": "own",
    "length": "short",
    "texture": "straight"
@@ -397,97 +350,130 @@
     "gltf": "joost.dress-warm.gltf",
     "lod": "joost.dress-warm.lod.glb",
     "tint_base": {
-     "clothes:toigo_fisherman_sweater": "#CFC6AE",
-     "clothes:elvs_male_trouser": "#5E4B3A",
-     "clothes:toigo_ankle_boots_male": "#3A2A1E"
+     "clothes:hc_linen_shirt": "#E4DCC8",
+     "clothes:hc_wool_trousers": "#473B31",
+     "clothes:hc_wool_waistcoat": "#887C68",
+     "clothes:hc_wool_jacket": "#3F4136",
+     "clothes:toigo_ankle_boots_male": "#44311F"
     },
     "warm": true,
     "garments": [
-     "toigo_fisherman_sweater",
-     "elvs_male_trouser",
+     "hc_linen_shirt",
+     "hc_wool_trousers",
+     "hc_wool_waistcoat",
+     "hc_wool_jacket",
      "toigo_ankle_boots_male"
     ],
-    "words": "a knitted jersey",
-    "tris": 54905
+    "hangs": {
+     "hc_linen_shirt": "none",
+     "hc_wool_trousers": "none",
+     "hc_wool_waistcoat": "none",
+     "hc_wool_jacket": "none"
+    },
+    "words": "a short wool jacket",
+    "tris": 74492
    },
    "best": {
     "gltf": "joost.dress-best.gltf",
     "lod": "joost.dress-best.lod.glb",
     "tint_base": {
-     "clothes:elvs_male_shirt_untucked_bd1": "#E2DCCB",
-     "clothes:elvs_male_trouser": "#3A3632",
+     "clothes:hc_linen_shirt": "#EDE8DA",
+     "clothes:hc_wool_trousers": "#393633",
+     "clothes:hc_wool_waistcoat": "#462E38",
      "clothes:mindfront_shoes_monk_strap_male": "#1E1A16"
     },
     "warm": false,
     "garments": [
-     "elvs_male_shirt_untucked_bd1",
-     "elvs_male_trouser",
+     "hc_linen_shirt",
+     "hc_wool_trousers",
+     "hc_wool_waistcoat",
      "mindfront_shoes_monk_strap_male"
     ],
-    "words": "a clean shirt and black trousers",
-    "tris": 56575
+    "hangs": {
+     "hc_linen_shirt": "none",
+     "hc_wool_trousers": "none",
+     "hc_wool_waistcoat": "none"
+    },
+    "words": "a double-breasted waistcoat and a clean shirt",
+    "tris": 78589
    }
   },
   "hair": {
-   "Hair_S_SideSweptFringe": {
-    "gltf": "joost.hair-Hair_S_SideSweptFringe.gltf",
-    "lod": "joost.hair-Hair_S_SideSweptFringe.lod.glb",
+   "Hair_S_SideComb": {
+    "gltf": "joost.hair-Hair_S_SideComb.gltf",
+    "lod": "joost.hair-Hair_S_SideComb.lod.glb",
     "length": "short",
     "texture": "straight",
-    "tris": 31488
+    "tris": 31245
    },
-   "Hair_S_BrushCut": {
-    "gltf": "joost.hair-Hair_S_BrushCut.gltf",
-    "lod": "joost.hair-Hair_S_BrushCut.lod.glb",
+   "Hair_S_Titus": {
+    "gltf": "joost.hair-Hair_S_Titus.gltf",
+    "lod": "joost.hair-Hair_S_Titus.lod.glb",
     "length": "short",
     "texture": "straight",
-    "tris": 26562
+    "tris": 31978
    },
-   "Hair_S_SlickBack": {
-    "gltf": "joost.hair-Hair_S_SlickBack.gltf",
-    "lod": "joost.hair-Hair_S_SlickBack.lod.glb",
+   "Hair_S_Crop": {
+    "gltf": "joost.hair-Hair_S_Crop.gltf",
+    "lod": "joost.hair-Hair_S_Crop.lod.glb",
     "length": "short",
     "texture": "straight",
-    "tris": 37234
+    "tris": 32684
    },
-   "Hair_S_Messy": {
-    "gltf": "joost.hair-Hair_S_Messy.gltf",
-    "lod": "joost.hair-Hair_S_Messy.lod.glb",
-    "length": "short",
+   "Hair_S_Queue": {
+    "gltf": "joost.hair-Hair_S_Queue.gltf",
+    "lod": "joost.hair-Hair_S_Queue.lod.glb",
+    "length": "long",
     "texture": "straight",
-    "tris": 34386
+    "tris": 30458
    },
-   "Hair_S_SweptUp": {
-    "gltf": "joost.hair-Hair_S_SweptUp.gltf",
-    "lod": "joost.hair-Hair_S_SweptUp.lod.glb",
+   "Hair_S_Receded": {
+    "gltf": "joost.hair-Hair_S_Receded.gltf",
+    "lod": "joost.hair-Hair_S_Receded.lod.glb",
     "length": "short",
     "texture": "straight",
-    "tris": 34140
+    "tris": 29160
    }
   }
  },
  "face": {
-  "k": 8,
+  "k": 14,
   "z": [
-   0.388,
-   1.222,
-   0.003,
-   0.136,
-   0.887,
-   -0.292,
-   -2.015,
-   -0.92
+   0.484,
+   1.17,
+   0.03,
+   0.017,
+   1.003,
+   -0.359,
+   -1.989,
+   -1.059,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
   ],
   "blink": [
-   0.0076,
-   -0.009,
-   -0.0071,
-   0.0087,
-   -0.0089,
-   -0.0124,
-   -0.0045,
-   0.0046
+   0.0039,
+   -0.0031,
+   -0.0062,
+   0.0021,
+   -0.0085,
+   -0.0111,
+   -0.0069,
+   0.0039,
+   0.0,
+   -0.0002,
+   -0.0,
+   0.0013,
+   -0.0377,
+   0.0
   ]
+ },
+ "hangs": {
+  "hc_wool_trousers": "none",
+  "hc_linen_smock": "none"
  },
  "tint": {
   "skin": [
@@ -496,8 +482,8 @@
   ],
   "hair": [],
   "clothes": [
-   "clothes:elvs_male_boho_top1",
-   "clothes:elvs_male_trouser",
+   "clothes:hc_linen_smock",
+   "clothes:hc_wool_trousers",
    "clothes:toigo_ankle_boots_male"
   ]
  },
@@ -505,9 +491,9 @@
   "skin": "#ECB593",
   "hair": "#6B3A22",
   "clothes": {
-   "clothes:elvs_male_boho_top1": "#7D8760",
-   "clothes:elvs_male_trouser": "#5E4B3A",
-   "clothes:toigo_ankle_boots_male": "#3A2A1E"
+   "clothes:hc_wool_trousers": "#473B31",
+   "clothes:hc_linen_smock": "#C9BD9F",
+   "clothes:toigo_ankle_boots_male": "#44311F"
   }
  },
  "wrinkles": {

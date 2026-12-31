@@ -19,26 +19,26 @@
  "lod": "mara.lod.glb",
  "rig": "metahuman",
  "build": {
-  "head": "/Users/augustgweon/Sims/hollow-creek/.cache/mh/mara/mh/dna/mara_Head.dna",
-  "body": "/Users/augustgweon/Sims/hollow-creek/.cache/mh/mara/mh/dna/mara_Body.dna",
+  "head": ".cache/mh/mara/mh/dna/mara_Head.dna",
+  "body": ".cache/mh/mara/mh/dna/mara_Body.dna",
   "head_lod": 1,
   "body_lod": 0,
-  "date": "2026-10-12",
-  "seconds": 686.5,
-  "textures": "/Users/augustgweon/Sims/hollow-creek/.cache/mh/mara/maps",
+  "date": "2026-12-29",
+  "seconds": 182.5,
+  "textures": ".cache/mh/mara/maps",
   "maps": {
-   "made": "2026-10-07 21:15:42",
+   "made": "2026-12-29 11:39:09",
    "exported": "2026-10-07 21:14:01",
    "freshness": "fresh"
   },
-  "grooms": "/Users/augustgweon/Sims/hollow-creek/.cache/mh/mara/mh",
+  "grooms": ".cache/mh/mara/mh",
   "outfit": "mara",
-  "posed": "/Users/augustgweon/Sims/hollow-creek/.cache/mh/mara/target/mara_posed.dna"
+  "posed": ".cache/mh/mara/target/mara_posed.dna"
  },
  "stats": {
   "head_joint_m": 1.483,
-  "tris": 160023,
-  "lod_tris": 26107,
+  "tris": 133352,
+  "lod_tris": 17452,
   "gltf": "mara.gltf",
   "textures": {
    "materials": [
@@ -51,21 +51,19 @@
    "skin_tone": "character (MetaHuman skin model)",
    "face_albedo": "synthesized"
   },
-  "textureBytes": 9426777,
-  "textureMemoryMB": 131,
-  "simplified": {
-   "clothes:elvs_ladies_apron": [
-    44056,
-    21110
-   ]
-  },
+  "textureBytes": 10521001,
+  "textureMemoryMB": 137.7,
   "lod": "mara.lod.glb",
-  "lodBytes": 389412,
-  "geometryBytes": 5803848,
+  "lodBytes": 276576,
+  "geometryBytes": 5638712,
   "simplified_lod": {
-   "clothes:mindfront_f_dress_09": [
-    4776,
-    932
+   "clothes:hc_linen_shift_stockings": [
+    7232,
+    900
+   ],
+   "clothes:hc_wool_gown": [
+    12690,
+    3116
    ]
   },
   "refit_cm": {
@@ -108,92 +106,120 @@
   },
   "reframe_deg_max": 40.9,
   "grooms": {
-   "Hair_S_UpdoBuns": {
+   "Hair_S_Chignon": {
     "full": {
      "lod": 0,
      "head": "SKM_Groom_Head_Legacy01",
-     "tris": 43220,
+     "tris": 27522,
      "bound_cm": [
-      1.02,
-      6.05,
-      10.41
+      0.61,
+      5.38,
+      7.71
      ],
      "root_offset_cm": {
       "groom_head": [
-       -0.01,
-       0.536,
-       4.953
+       0.077,
+       0.392,
+       4.727
       ],
       "rendered": [
-       -0.007,
-       0.543,
-       4.978
+       0.08,
+       0.397,
+       4.785
       ]
      },
      "offset_change_mm": [
-      -0.21,
-      0.04,
+      -0.19,
+      0.05,
       0.39
      ],
-     "pushed": 58
+     "pushed": 156
     },
     "distant": {
-     "lod": 4,
+     "lod": 1,
      "head": "SKM_Groom_Head_Legacy01",
-     "tris": 2098,
+     "tris": 1128,
      "bound_cm": [
-      0.78,
-      5.92,
-      9.51
+      0.52,
+      4.76,
+      7.62
      ],
      "root_offset_cm": {
       "groom_head": [
-       -0.03,
-       0.191,
-       1.469
+       0.078,
+       0.179,
+       0.846
       ],
       "rendered": [
-       -0.033,
-       0.194,
-       1.476
+       0.08,
+       0.182,
+       0.847
       ]
      },
      "offset_change_mm": [
-      -0.22,
-      0.03,
-      0.35
+      -0.04,
+      0.04,
+      0.37
      ],
-     "pushed": 26
+     "pushed": 1
     }
    },
-   "Eyebrows_S_FlatThin": {
+   "Eyebrows_M_Thick": {
     "full": {
      "lod": 0,
-     "head": "SKM_Groom_Head_Legacy02",
-     "tris": 4148,
+     "head": "SKM_Groom_Head_Legacy01",
+     "tris": 2448,
      "bound_cm": [
-      0.11,
-      0.34,
-      0.57
+      0.09,
+      0.24,
+      0.36
      ],
      "root_offset_cm": {
       "groom_head": [
-       -0.039,
-       0.067,
-       0.338
+       0.022,
+       0.05,
+       0.184
       ],
       "rendered": [
-       -0.034,
-       0.075,
-       0.346
+       0.028,
+       0.063,
+       0.192
       ]
      },
      "offset_change_mm": [
       -0.02,
-      0.07,
-      0.25
+      0.06,
+      0.28
      ],
-     "pushed": 14
+     "pushed": 91
+    },
+    "distant": {
+     "lod": 0,
+     "head": "SKM_Groom_Head_Legacy01",
+     "tris": 2448,
+     "bound_cm": [
+      0.09,
+      0.24,
+      0.36
+     ],
+     "root_offset_cm": {
+      "groom_head": [
+       0.022,
+       0.05,
+       0.184
+      ],
+      "rendered": [
+       0.028,
+       0.063,
+       0.192
+      ]
+     },
+     "offset_change_mm": [
+      -0.02,
+      0.06,
+      0.28
+     ],
+     "pushed": 91
     }
    }
   },
@@ -213,218 +239,49 @@
     ]
    },
    "clothes_bind": "all",
-   "sleeveless": {
-    "clothes:elvs_ruffle_sleeve_peasant_blouse_1": {
-     "tris": [
-      2588,
-      1763
-     ]
-    }
-   },
-   "smoothed": {
-    "clothes:elvs_ruffle_sleeve_peasant_blouse_1": {
-     "tris": [
-      1763,
-      7052
-     ],
-     "median_edge_cm": 2.46,
-     "hard": 0,
-     "capped": 87,
-     "hem_edges": 133,
-     "max_mm": 2.91,
-     "hem_points_relaxed": 133
-    }
-   },
-   "bridged": {
-    "clothes:elvs_ruffle_sleeve_peasant_blouse_1": {
-     "moved_share": 0.593,
-     "p95_mm": 5.6,
-     "max_mm": 9.9,
-     "capped": 3134
-    },
-    "clothes:mindfront_f_dress_09": {
-     "moved_share": 0.479,
-     "p95_mm": 9.9,
-     "max_mm": 27.0,
-     "capped": 1597
-    }
-   },
-   "drape_sim": {
-    "clothes:elvs_ruffle_sleeve_peasant_blouse_1": {
-     "parts": [
-      {
-       "verts": 14368,
-       "held": 12697,
-       "beneath": 0,
-       "seconds": 23.8
-      }
-     ],
-     "relief_p5_p95_mm": [
-      -0.8,
-      0.6
-     ],
-     "outline_p5_p95_mm": [
-      -0.2,
-      0.1
-     ],
-     "capped": 14
-    },
-    "clothes:mindfront_f_dress_09": {
-     "parts": [
-      {
-       "verts": 32080,
-       "held": 6588,
-       "beneath": 0,
-       "seconds": 58.3
-      }
-     ],
-     "relief_p5_p95_mm": [
-      -1.9,
-      2.0
-     ],
-     "outline_p5_p95_mm": null,
-     "capped": 0
-    }
-   },
-   "draped": {
-    "clothes:mindfront_f_dress_09": {
-     "moved_share": 0.299,
-     "p95_mm": 6.14,
-     "max_mm": 15.48,
-     "capped": 20
-    }
-   },
-   "beneath": {
-    "clothes:mindfront_f_dress_09": {
-     "tris": [
-      15920,
-      15720
-     ],
-     "drawn_in": 0,
-     "drawn_mm_max": 0.0
-    },
-    "clothes:elvs_ruffle_sleeve_peasant_blouse_1": {
-     "tris": [
-      7052,
-      4397
-     ],
-     "drawn_in": 12,
-     "drawn_mm_max": 4.1
-    }
-   },
-   "shod_mpfb_mask": 0,
-   "hidden_full": {
-    "faces": 13371,
-    "of": 30408
-   },
-   "sleeveless_lod": {
-    "clothes:elvs_ruffle_sleeve_peasant_blouse_1": {
-     "tris": [
-      776,
-      440
-     ]
-    }
-   },
-   "lod_reshaped": {
-    "clothes:elvs_ruffle_sleeve_peasant_blouse_1": {
-     "p95_mm": 7.1,
-     "max_mm": 14.1
-    },
-    "clothes:mindfront_f_dress_09": {
-     "p95_mm": 12.6,
-     "max_mm": 34.5
-    }
-   },
-   "beneath_lod": {
-    "clothes:mindfront_f_dress_09": {
-     "tris": [
-      4776,
-      4776
-     ],
-     "drawn_in": 0,
-     "drawn_mm_max": 0.0
-    },
-    "clothes:elvs_ruffle_sleeve_peasant_blouse_1": {
-     "tris": [
-      440,
-      440
-     ],
-     "drawn_in": 7,
-     "drawn_mm_max": 4.2
-    }
-   },
-   "hidden_lod": {
-    "faces": 1520,
-    "of": 3364
-   },
-   "hidden_lod_head": {
-    "faces": 48,
-    "of": 2572
-   },
    "tucked": {
     "full": {
-     "verts": 278,
-     "max_mm": 18.0,
-     "median_mm": 1.9
+     "verts": 991,
+     "max_mm": 7.3,
+     "median_mm": 4.3
     },
     "lod": {
-     "verts": 37,
-     "max_mm": 17.7,
-     "median_mm": 2.8
+     "verts": 260,
+     "max_mm": 22.6,
+     "median_mm": 11.2
     }
    },
-   "garments": {
-    "clothes:dressupdoc_balletflat1": {
-     "tris": 1384,
-     "pushed": 0,
-     "moved_cm": 6.7
-    },
-    "clothes:elvs_ladies_apron": {
-     "tris": 44056,
-     "pushed": 0,
-     "moved_cm": 4.1
-    },
-    "clothes:elvs_ruffle_sleeve_peasant_blouse_1": {
-     "tris": 2588,
-     "pushed": 0,
-     "moved_cm": 7.3
-    },
-    "clothes:mindfront_f_dress_09": {
-     "tris": 15920,
-     "pushed": 0,
-     "moved_cm": 9.0
-    }
-   }
+   "garments": {}
   },
   "skin_light": {
    "sky_p5_p50_p95": [
     0.0,
-    0.595,
-    0.976
+    0.677,
+    0.984
    ],
    "bent_tilt_deg_p50_p95": [
-    5.8,
-    59.6
+    5.3,
+    59.9
    ],
    "cone_deg_p5_p50": [
     0.0,
-    75.9
+    75.3
    ],
-   "thin_under_6mm": 0.0243,
-   "occluder_points": 8788149
+   "thin_under_6mm": 0.0326,
+   "occluder_points": 6108581
   },
   "detail": {
    "hair_light": {
     "visibility_p5_p25_p50_p75_p95": {
-     "mh_hair:Hair_S_Updo": [
-      0.003,
-      0.104,
-      0.458,
-      0.766,
-      0.971
+     "mh_hair:Hair_S_LowPonytail": [
+      0.0,
+      0.124,
+      0.539,
+      0.845,
+      0.991
      ]
     },
-    "seconds": 4.0
+    "seconds": 4.5
    },
    "cloth_light": {
     "skipped": "no textured garments"
@@ -434,7 +291,7 @@
  },
  "wardrobe": {
   "own": {
-   "hair": "Hair_S_UpdoBuns",
+   "hair": "Hair_S_Chignon",
    "dress": "own",
    "length": "long",
    "texture": "straight"
@@ -444,75 +301,100 @@
     "gltf": "mara.dress-plain.gltf",
     "lod": "mara.dress-plain.lod.glb",
     "tint_base": {
-     "clothes:elvs_ruffle_sleeve_peasant_blouse_1": "#E2DCCB",
-     "clothes:mindfront_f_dress_09": "#4F6480",
-     "clothes:dressupdoc_balletflat1": "#6B4F3A"
+     "clothes:hc_linen_shift_stockings": "#E4DCC8",
+     "clothes:hc_wool_gown": "#4B4F52",
+     "clothes:dressupdoc_balletflat1": "#2E2A26"
     },
     "warm": false,
     "garments": [
-     "elvs_ruffle_sleeve_peasant_blouse_1",
-     "mindfront_f_dress_09",
+     "hc_linen_shift_stockings",
+     "hc_wool_gown",
      "dressupdoc_balletflat1"
     ],
+    "hangs": {
+     "hc_linen_shift_stockings": "none",
+     "hc_wool_gown": "gown"
+    },
     "words": "everyday clothes",
-    "tris": 60125
+    "tris": 63800
    },
    "warm": {
     "gltf": "mara.dress-warm.gltf",
     "lod": "mara.dress-warm.lod.glb",
     "tint_base": {
-     "clothes:mindfront_knitted_sweater_02": "#857660",
-     "clothes:mindfront_f_dress_09": "#4F6480",
-     "clothes:dressupdoc_balletflat1": "#6B4F3A"
+     "clothes:hc_linen_shift_stockings": "#E4DCC8",
+     "clothes:hc_wool_gown": "#4B4F52",
+     "clothes:hc_wool_shawl": "#6A6A65",
+     "clothes:dressupdoc_balletflat1": "#2E2A26"
     },
     "warm": true,
     "garments": [
-     "mindfront_knitted_sweater_02",
-     "mindfront_f_dress_09",
+     "hc_linen_shift_stockings",
+     "hc_wool_gown",
+     "hc_wool_shawl",
      "dressupdoc_balletflat1"
     ],
-    "words": "a knitted jersey over a skirt",
-    "tris": 56443
+    "hangs": {
+     "hc_linen_shift_stockings": "none",
+     "hc_wool_gown": "gown",
+     "hc_wool_shawl": "none"
+    },
+    "words": "a woollen shawl",
+    "tris": 64541
    },
    "best": {
     "gltf": "mara.dress-best.gltf",
     "lod": "mara.dress-best.lod.glb",
     "tint_base": {
-     "clothes:elvs_ruffle_sleeve_peasant_blouse_1": "#E2DCCB",
-     "clothes:mindfront_f_dress_09": "#2B2826",
+     "clothes:hc_linen_shift_stockings": "#EDE8DA",
+     "clothes:hc_wool_gown": "#2E2C2E",
+     "clothes:hc_linen_kerchief": "#EDE8DA",
      "clothes:dressupdoc_balletflat1": "#2E2A26"
     },
     "warm": false,
     "garments": [
-     "elvs_ruffle_sleeve_peasant_blouse_1",
-     "mindfront_f_dress_09",
+     "hc_linen_shift_stockings",
+     "hc_wool_gown",
+     "hc_linen_kerchief",
      "dressupdoc_balletflat1"
     ],
-    "words": "a dark gown over a clean shift",
-    "tris": 60125
+    "hangs": {
+     "hc_linen_shift_stockings": "none",
+     "hc_wool_gown": "gown",
+     "hc_linen_kerchief": "none"
+    },
+    "words": "a good gown and a crossed kerchief",
+    "tris": 64341
    }
   },
   "hair": {
-   "Hair_L_Straight": {
-    "gltf": "mara.hair-Hair_L_Straight.gltf",
-    "lod": "mara.hair-Hair_L_Straight.lod.glb",
+   "Hair_S_SideCoil": {
+    "gltf": "mara.hair-Hair_S_SideCoil.gltf",
+    "lod": "mara.hair-Hair_S_SideCoil.lod.glb",
     "length": "long",
     "texture": "straight",
-    "tris": 34790
+    "tris": 32475
    },
-   "Hair_M_Layered": {
-    "gltf": "mara.hair-Hair_M_Layered.gltf",
-    "lod": "mara.hair-Hair_M_Layered.lod.glb",
+   "Hair_L_Plait": {
+    "gltf": "mara.hair-Hair_L_Plait.gltf",
+    "lod": "mara.hair-Hair_L_Plait.lod.glb",
     "length": "long",
     "texture": "straight",
-    "tris": 37758
+    "tris": 36302
    },
-   "Hair_M_BobBangs": {
-    "gltf": "mara.hair-Hair_M_BobBangs.gltf",
-    "lod": "mara.hair-Hair_M_BobBangs.lod.glb",
+   "Hair_S_CrownPlaits": {
+    "gltf": "mara.hair-Hair_S_CrownPlaits.gltf",
+    "lod": "mara.hair-Hair_S_CrownPlaits.lod.glb",
     "length": "long",
     "texture": "straight",
-    "tris": 35992
+    "tris": 40854
+   },
+   "Hair_S_HighKnot": {
+    "gltf": "mara.hair-Hair_S_HighKnot.gltf",
+    "lod": "mara.hair-Hair_S_HighKnot.lod.glb",
+    "length": "long",
+    "texture": "straight",
+    "tris": 38880
    },
    "Hair_S_LowPonytail": {
     "gltf": "mara.hair-Hair_S_LowPonytail.gltf",
@@ -520,38 +402,48 @@
     "length": "long",
     "texture": "straight",
     "tris": 30100
-   },
-   "Hair_S_Updo": {
-    "gltf": "mara.hair-Hair_S_Updo.gltf",
-    "lod": "mara.hair-Hair_S_Updo.lod.glb",
-    "length": "long",
-    "texture": "straight",
-    "tris": 29948
    }
   }
  },
  "face": {
-  "k": 8,
+  "k": 14,
   "z": [
-   0.792,
-   1.37,
-   0.104,
-   -0.289,
-   0.655,
-   0.451,
-   1.306,
-   -1.378
+   0.92,
+   1.299,
+   0.07,
+   -0.258,
+   0.629,
+   0.394,
+   1.345,
+   -1.309,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
   ],
   "blink": [
-   0.0079,
-   -0.0076,
-   -0.0054,
-   0.0077,
-   -0.008,
-   -0.0106,
-   -0.004,
-   0.0036
+   0.0048,
+   -0.0027,
+   -0.0046,
+   0.0021,
+   -0.0077,
+   -0.0095,
+   -0.0061,
+   0.003,
+   0.0,
+   0.0005,
+   -0.0,
+   0.0011,
+   -0.0319,
+   0.0
   ]
+ },
+ "hangs": {
+  "hc_linen_shift_stockings": "none",
+  "hc_wool_gown": "gown",
+  "hc_linen_apron": "apron"
  },
  "tint": {
   "skin": [
@@ -561,19 +453,19 @@
   "hair": [],
   "clothes": [
    "clothes:dressupdoc_balletflat1",
-   "clothes:elvs_ladies_apron",
-   "clothes:elvs_ruffle_sleeve_peasant_blouse_1",
-   "clothes:mindfront_f_dress_09"
+   "clothes:hc_linen_apron",
+   "clothes:hc_linen_shift_stockings",
+   "clothes:hc_wool_gown"
   ]
  },
  "tint_base": {
   "skin": "#C99677",
   "hair": "#8E877C",
   "clothes": {
-   "clothes:elvs_ruffle_sleeve_peasant_blouse_1": "#E2DCCB",
-   "clothes:mindfront_f_dress_09": "#4F6480",
-   "clothes:elvs_ladies_apron": "#E2DACA",
-   "clothes:dressupdoc_balletflat1": "#6B4F3A"
+   "clothes:hc_linen_shift_stockings": "#E4DCC8",
+   "clothes:hc_wool_gown": "#4B4F52",
+   "clothes:hc_linen_apron": "#D6CDB9",
+   "clothes:dressupdoc_balletflat1": "#2E2A26"
   }
  },
  "wrinkles": {
@@ -636,8 +528,8 @@
     "wm1.jawOpen": 1.0
    },
    "mouthClose": {
-    "wm1.chinRaise_R": 0.5,
-    "wm1.chinRaise_L": 0.5
+    "wm1.chinRaise_L": 0.5,
+    "wm1.chinRaise_R": 0.5
    },
    "mouthDimpleLeft": {
     "wm3.smile_L": 0.4,

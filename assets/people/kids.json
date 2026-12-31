@@ -14,18 +14,15 @@
     "clothes": true
    },
    "clothes": [
-    "clothes:elvs_crude_t-shirt_male",
-    "clothes:punkduck_male_classic_jeans"
+    "clothes:hc_linen_frock"
    ],
    "wear": {
     "light": [
-     "clothes:elvs_crude_t-shirt_male",
-     "clothes:elvs_male_trouser_short_1"
+     "clothes:hc_linen_frock"
     ],
     "warm": [
-     "clothes:elvs_crude_t-shirt_male",
-     "clothes:punkduck_male_classic_jeans",
-     "clothes:punkduck_winter_coat"
+     "clothes:hc_linen_frock",
+     "clothes:hc_wool_coat_shawl"
     ]
    }
   },
@@ -43,18 +40,15 @@
     "clothes": true
    },
    "clothes": [
-    "clothes:cortu_cargo_pants",
-    "clothes:elvs_crude_t-shirt_male"
+    "clothes:hc_linen_frock"
    ],
    "wear": {
     "light": [
-     "clothes:elvs_crude_t-shirt_male",
-     "clothes:elvs_male_trouser_short_1"
+     "clothes:hc_linen_frock"
     ],
     "warm": [
-     "clothes:cortu_cargo_pants",
-     "clothes:elvs_crude_t-shirt_male",
-     "clothes:punkduck_winter_coat"
+     "clothes:hc_linen_frock",
+     "clothes:hc_wool_coat"
     ]
    }
   },
@@ -72,18 +66,15 @@
     "clothes": true
    },
    "clothes": [
-    "clothes:cortu_cargo_pants",
-    "clothes:elvs_crude_t-shirt_male"
+    "clothes:hc_linen_frock"
    ],
    "wear": {
     "light": [
-     "clothes:elvs_crude_t-shirt_male",
-     "clothes:elvs_male_trouser_short_1"
+     "clothes:hc_linen_frock"
     ],
     "warm": [
-     "clothes:cortu_cargo_pants",
-     "clothes:elvs_crude_t-shirt_male",
-     "clothes:punkduck_winter_coat"
+     "clothes:hc_linen_frock",
+     "clothes:hc_wool_coat_shawl"
     ]
    }
   },
@@ -97,22 +88,19 @@
    "walk_speed": 1.1,
    "tint": {
     "skin": true,
-    "hair": false,
+    "hair": true,
     "clothes": true
    },
    "clothes": [
-    "clothes:elvs_crude_t-shirt_male",
-    "clothes:punkduck_male_classic_jeans"
+    "clothes:hc_wool_trousers"
    ],
    "wear": {
     "light": [
-     "clothes:elvs_crude_t-shirt_male",
-     "clothes:elvs_male_trouser_short_1"
+     "clothes:hc_wool_trousers"
     ],
     "warm": [
-     "clothes:elvs_crude_t-shirt_male",
-     "clothes:punkduck_male_classic_jeans",
-     "clothes:punkduck_winter_coat"
+     "clothes:hc_wool_coat",
+     "clothes:hc_wool_shortbreeches"
     ]
    }
   },
@@ -126,22 +114,19 @@
    "walk_speed": 1.1,
    "tint": {
     "skin": true,
-    "hair": false,
+    "hair": true,
     "clothes": true
    },
    "clothes": [
-    "clothes:elvs_crude_t-shirt_male",
-    "clothes:punkduck_male_classic_jeans"
+    "clothes:hc_wool_trousers"
    ],
    "wear": {
     "light": [
-     "clothes:elvs_crude_t-shirt_male",
-     "clothes:elvs_male_trouser_short_1"
+     "clothes:hc_wool_trousers"
     ],
     "warm": [
-     "clothes:elvs_crude_t-shirt_male",
-     "clothes:punkduck_male_classic_jeans",
-     "clothes:punkduck_winter_coat"
+     "clothes:hc_wool_coat",
+     "clothes:hc_wool_trousers"
     ]
    }
   },
@@ -159,18 +144,17 @@
     "clothes": true
    },
    "clothes": [
-    "clothes:namuhekam_male_polo_shirt",
-    "clothes:toigo_wool_pants"
+    "clothes:hc_wool_shortbreeches",
+    "clothes:hc_wool_vest"
    ],
    "wear": {
     "light": [
-     "clothes:elvs_crude_t-shirt_male",
-     "clothes:elvs_male_trouser_short_1"
+     "clothes:hc_wool_trousers"
     ],
     "warm": [
-     "clothes:namuhekam_male_polo_shirt",
-     "clothes:punkduck_winter_coat",
-     "clothes:toigo_wool_pants"
+     "clothes:hc_wool_coat",
+     "clothes:hc_wool_shortbreeches",
+     "clothes:hc_wool_vest"
     ]
    }
   },
@@ -188,8 +172,7 @@
     "clothes": true
    },
    "clothes": [
-    "clothes:joepal_crude_t-shirt_female",
-    "clothes:toigo_wool_pants"
+    "clothes:hc_wool_gown"
    ]
   },
   {
@@ -206,8 +189,8 @@
     "clothes": true
    },
    "clothes": [
-    "clothes:joepal_crude_t-shirt_female",
-    "clothes:toigo_wool_pants"
+    "clothes:hc_wool_bodice",
+    "clothes:hc_wool_skirt"
    ]
   },
   {
@@ -224,8 +207,8 @@
     "clothes": true
    },
    "clothes": [
-    "clothes:mindfront_knitted_sweater_02",
-    "clothes:toigo_wool_pants"
+    "clothes:hc_wool_bodice",
+    "clothes:hc_wool_skirt"
    ]
   },
   {
@@ -242,8 +225,8 @@
     "clothes": true
    },
    "clothes": [
-    "clothes:elvs_crude_t-shirt_male",
-    "clothes:punkduck_male_classic_jeans"
+    "clothes:hc_wool_shortbreeches",
+    "clothes:hc_wool_vest"
    ]
   },
   {
@@ -256,12 +239,11 @@
    "walk_speed": 1.3,
    "tint": {
     "skin": true,
-    "hair": false,
+    "hair": true,
     "clothes": true
    },
    "clothes": [
-    "clothes:mindfront_knitted_sweater_01",
-    "clothes:punkduck_male_classic_jeans"
+    "clothes:hc_wool_trousers"
    ]
   },
   {
@@ -278,8 +260,8 @@
     "clothes": true
    },
    "clothes": [
-    "clothes:mindfront_male_trousers_2",
-    "clothes:namuhekam_male_polo_shirt"
+    "clothes:hc_wool_trousers",
+    "clothes:hc_wool_vest"
    ]
   },
   {
@@ -297,18 +279,15 @@
     "clothes": true
    },
    "clothes": [
-    "clothes:elvs_crude_t-shirt_male",
-    "clothes:punkduck_male_classic_jeans"
+    "clothes:hc_linen_frock"
    ],
    "wear": {
     "light": [
-     "clothes:elvs_crude_t-shirt_male",
-     "clothes:elvs_male_trouser_short_1"
+     "clothes:hc_linen_frock"
     ],
     "warm": [
-     "clothes:elvs_crude_t-shirt_male",
-     "clothes:punkduck_male_classic_jeans",
-     "clothes:punkduck_winter_coat"
+     "clothes:hc_linen_frock",
+     "clothes:hc_wool_coat"
     ]
    }
   },
@@ -326,18 +305,15 @@
     "clothes": true
    },
    "clothes": [
-    "clothes:elvs_crude_t-shirt_male",
-    "clothes:mindfront_male_trousers_2"
+    "clothes:hc_linen_frock"
    ],
    "wear": {
     "light": [
-     "clothes:elvs_crude_t-shirt_male",
-     "clothes:elvs_male_trouser_short_1"
+     "clothes:hc_linen_frock"
     ],
     "warm": [
-     "clothes:elvs_crude_t-shirt_male",
-     "clothes:mindfront_male_trousers_2",
-     "clothes:punkduck_winter_coat"
+     "clothes:hc_linen_frock",
+     "clothes:hc_wool_coat"
     ]
    }
   },
@@ -355,18 +331,15 @@
     "clothes": true
    },
    "clothes": [
-    "clothes:mindfront_knitted_sweater_01",
-    "clothes:mindfront_male_trousers_2"
+    "clothes:hc_linen_frock"
    ],
    "wear": {
     "light": [
-     "clothes:elvs_crude_t-shirt_male",
-     "clothes:elvs_male_trouser_short_1"
+     "clothes:hc_linen_frock"
     ],
     "warm": [
-     "clothes:mindfront_knitted_sweater_01",
-     "clothes:mindfront_male_trousers_2",
-     "clothes:punkduck_winter_coat"
+     "clothes:hc_linen_frock",
+     "clothes:hc_wool_coat"
     ]
    }
   },
@@ -384,18 +357,15 @@
     "clothes": true
    },
    "clothes": [
-    "clothes:mindfront_knitted_sweater_01",
-    "clothes:mindfront_male_trousers_2"
+    "clothes:hc_linen_frock"
    ],
    "wear": {
     "light": [
-     "clothes:elvs_crude_t-shirt_male",
-     "clothes:elvs_male_trouser_short_1"
+     "clothes:hc_linen_frock"
     ],
     "warm": [
-     "clothes:mindfront_knitted_sweater_01",
-     "clothes:mindfront_male_trousers_2",
-     "clothes:punkduck_winter_coat"
+     "clothes:hc_linen_frock",
+     "clothes:hc_wool_coat"
     ]
    }
   },
@@ -409,22 +379,19 @@
    "walk_speed": 0.65,
    "tint": {
     "skin": true,
-    "hair": false,
+    "hair": true,
     "clothes": true
    },
    "clothes": [
-    "clothes:mindfront_knitted_sweater_01",
-    "clothes:mindfront_male_trousers_2"
+    "clothes:hc_wool_trousers"
    ],
    "wear": {
     "light": [
-     "clothes:elvs_crude_t-shirt_male",
-     "clothes:elvs_male_trouser_short_1"
+     "clothes:hc_wool_trousers"
     ],
     "warm": [
-     "clothes:mindfront_knitted_sweater_01",
-     "clothes:mindfront_male_trousers_2",
-     "clothes:punkduck_winter_coat"
+     "clothes:hc_wool_coat",
+     "clothes:hc_wool_trousers"
     ]
    }
   },
@@ -438,22 +405,19 @@
    "walk_speed": 0.65,
    "tint": {
     "skin": true,
-    "hair": false,
+    "hair": true,
     "clothes": true
    },
    "clothes": [
-    "clothes:mindfront_knitted_sweater_01",
-    "clothes:mindfront_male_trousers_2"
+    "clothes:hc_wool_trousers"
    ],
    "wear": {
     "light": [
-     "clothes:elvs_crude_t-shirt_male",
-     "clothes:elvs_male_trouser_short_1"
+     "clothes:hc_wool_trousers"
     ],
     "warm": [
-     "clothes:mindfront_knitted_sweater_01",
-     "clothes:mindfront_male_trousers_2",
-     "clothes:punkduck_winter_coat"
+     "clothes:hc_wool_coat",
+     "clothes:hc_wool_trousers"
     ]
    }
   },
@@ -471,18 +435,15 @@
     "clothes": true
    },
    "clothes": [
-    "clothes:elvs_crude_t-shirt_male",
-    "clothes:mindfront_male_trousers_2"
+    "clothes:hc_wool_trousers"
    ],
    "wear": {
     "light": [
-     "clothes:elvs_crude_t-shirt_male",
-     "clothes:elvs_male_trouser_short_1"
+     "clothes:hc_wool_trousers"
     ],
     "warm": [
-     "clothes:elvs_crude_t-shirt_male",
-     "clothes:mindfront_male_trousers_2",
-     "clothes:punkduck_winter_coat"
+     "clothes:hc_wool_coat",
+     "clothes:hc_wool_trousers"
     ]
    }
   },
@@ -500,18 +461,15 @@
     "clothes": true
    },
    "clothes": [
-    "clothes:mindfront_knitted_sweater_02",
-    "clothes:toigo_wool_pants"
+    "clothes:hc_linen_frock"
    ],
    "wear": {
     "light": [
-     "clothes:joepal_crude_t-shirt_female",
-     "clothes:punkduck_female_short_jeans"
+     "clothes:hc_linen_frock"
     ],
     "warm": [
-     "clothes:mindfront_knitted_sweater_02",
-     "clothes:punkduck_winter_coat",
-     "clothes:toigo_wool_pants"
+     "clothes:hc_linen_frock",
+     "clothes:hc_wool_coat_shawl"
     ]
    }
   },
@@ -529,18 +487,15 @@
     "clothes": true
    },
    "clothes": [
-    "clothes:joepal_crude_t-shirt_female",
-    "clothes:toigo_wool_pants"
+    "clothes:hc_linen_frock"
    ],
    "wear": {
     "light": [
-     "clothes:joepal_crude_t-shirt_female",
-     "clothes:punkduck_female_short_jeans"
+     "clothes:hc_linen_frock"
     ],
     "warm": [
-     "clothes:joepal_crude_t-shirt_female",
-     "clothes:punkduck_winter_coat",
-     "clothes:toigo_wool_pants"
+     "clothes:hc_linen_frock",
+     "clothes:hc_wool_coat"
     ]
    }
   },
@@ -558,18 +513,15 @@
     "clothes": true
    },
    "clothes": [
-    "clothes:joepal_crude_t-shirt_female",
-    "clothes:toigo_wool_pants"
+    "clothes:hc_linen_frock"
    ],
    "wear": {
     "light": [
-     "clothes:joepal_crude_t-shirt_female",
-     "clothes:punkduck_female_short_jeans"
+     "clothes:hc_linen_frock"
     ],
     "warm": [
-     "clothes:joepal_crude_t-shirt_female",
-     "clothes:punkduck_winter_coat",
-     "clothes:toigo_wool_pants"
+     "clothes:hc_linen_frock",
+     "clothes:hc_wool_coat_shawl"
     ]
    }
   },
@@ -583,22 +535,21 @@
    "walk_speed": 1.25,
    "tint": {
     "skin": true,
-    "hair": false,
+    "hair": true,
     "clothes": true
    },
    "clothes": [
-    "clothes:mindfront_knitted_sweater_01",
-    "clothes:punkduck_male_classic_jeans"
+    "clothes:hc_wool_shortbreeches",
+    "clothes:hc_wool_vest"
    ],
    "wear": {
     "light": [
-     "clothes:elvs_crude_t-shirt_male",
-     "clothes:elvs_male_trouser_short_1"
+     "clothes:hc_wool_trousers"
     ],
     "warm": [
-     "clothes:mindfront_knitted_sweater_01",
-     "clothes:punkduck_male_classic_jeans",
-     "clothes:punkduck_winter_coat"
+     "clothes:hc_wool_coat",
+     "clothes:hc_wool_shortbreeches",
+     "clothes:hc_wool_vest"
     ]
    }
   },
@@ -612,22 +563,21 @@
    "walk_speed": 1.25,
    "tint": {
     "skin": true,
-    "hair": false,
+    "hair": true,
     "clothes": true
    },
    "clothes": [
-    "clothes:elvs_crude_t-shirt_male",
-    "clothes:punkduck_male_classic_jeans"
+    "clothes:hc_wool_trousers",
+    "clothes:hc_wool_vest"
    ],
    "wear": {
     "light": [
-     "clothes:elvs_crude_t-shirt_male",
-     "clothes:elvs_male_trouser_short_1"
+     "clothes:hc_wool_trousers"
     ],
     "warm": [
-     "clothes:elvs_crude_t-shirt_male",
-     "clothes:punkduck_male_classic_jeans",
-     "clothes:punkduck_winter_coat"
+     "clothes:hc_wool_coat",
+     "clothes:hc_wool_trousers",
+     "clothes:hc_wool_vest"
     ]
    }
   },
@@ -645,18 +595,17 @@
     "clothes": true
    },
    "clothes": [
-    "clothes:elvs_crude_t-shirt_male",
-    "clothes:punkduck_male_classic_jeans"
+    "clothes:hc_wool_trousers",
+    "clothes:hc_wool_vest"
    ],
    "wear": {
     "light": [
-     "clothes:elvs_crude_t-shirt_male",
-     "clothes:elvs_male_trouser_short_1"
+     "clothes:hc_wool_trousers"
     ],
     "warm": [
-     "clothes:elvs_crude_t-shirt_male",
-     "clothes:punkduck_male_classic_jeans",
-     "clothes:punkduck_winter_coat"
+     "clothes:hc_wool_coat",
+     "clothes:hc_wool_trousers",
+     "clothes:hc_wool_vest"
     ]
    }
   }

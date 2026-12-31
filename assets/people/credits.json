@@ -38,12 +38,8 @@
    "author": "Elvaerwyn",
    "license": "CC-BY",
    "people": [
-    "Joost",
-    "Kojo",
     "Paolo",
-    "Sam",
-    "Teo",
-    "Yonas"
+    "Sam"
    ]
   },
   {
@@ -58,16 +54,6 @@
     "Sam",
     "Teo",
     "Yonas"
-   ]
-  },
-  {
-   "asset": "elvs_male_trouser_short_1",
-   "kind": "clothes",
-   "author": "Elvaerwyn",
-   "license": "CC-BY",
-   "people": [
-    "Lena",
-    "the children"
    ]
   },
   {
@@ -101,35 +87,6 @@
    ]
   },
   {
-   "asset": "mindfront_knitted_sweater_01",
-   "kind": "clothes",
-   "author": "Mindfront",
-   "license": "CC-BY",
-   "people": [
-    "the children"
-   ]
-  },
-  {
-   "asset": "mindfront_knitted_sweater_02",
-   "kind": "clothes",
-   "author": "Mindfront",
-   "license": "CC-BY",
-   "people": [
-    "Haruka",
-    "Mara",
-    "the children"
-   ]
-  },
-  {
-   "asset": "mindfront_male_trousers_2",
-   "kind": "clothes",
-   "author": "Mindfront",
-   "license": "CC-BY",
-   "people": [
-    "the children"
-   ]
-  },
-  {
    "asset": "mindfront_shoes_monk_strap_male",
    "kind": "clothes",
    "author": "Mindfront",
@@ -140,27 +97,7 @@
     "Paolo",
     "Sam",
     "Teo",
-    "Yonas",
-    "the children"
-   ]
-  },
-  {
-   "asset": "punkduck_comfortable_sneakers",
-   "kind": "clothes",
-   "author": "punkduck",
-   "license": "CC-BY",
-   "people": [
-    "Lena",
-    "the children"
-   ]
-  },
-  {
-   "asset": "punkduck_female_short_jeans",
-   "kind": "clothes",
-   "author": "punkduck",
-   "license": "CC-BY",
-   "people": [
-    "the children"
+    "Yonas"
    ]
   },
   {
@@ -172,53 +109,7 @@
     "Anjali",
     "Haruka",
     "Ines",
-    "Nadia",
-    "Romy"
-   ]
-  },
-  {
-   "asset": "punkduck_male_classic_jeans",
-   "kind": "clothes",
-   "author": "punkduck",
-   "license": "CC-BY",
-   "people": [
-    "Lena",
-    "the children"
-   ]
-  },
-  {
-   "asset": "punkduck_tennis_shoes",
-   "kind": "clothes",
-   "author": "punkduck",
-   "license": "CC-BY",
-   "people": [
-    "the children"
-   ]
-  },
-  {
-   "asset": "punkduck_winter_coat",
-   "kind": "clothes",
-   "author": "punkduck",
-   "license": "CC-BY",
-   "people": [
-    "Anjali",
-    "Defne",
-    "Ines",
-    "Lena",
-    "Nadia",
-    "Paolo",
-    "Romy",
-    "Teo",
-    "the children"
-   ]
-  },
-  {
-   "asset": "elvs_braided_rows",
-   "kind": "hair",
-   "author": "Elvaerwyn",
-   "license": "CC-BY",
-   "people": [
-    "the children"
+    "Nadia"
    ]
   }
  ],

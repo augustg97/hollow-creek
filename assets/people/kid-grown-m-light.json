@@ -17,34 +17,37 @@
  },
  "gltf": "kid-grown-m-light.gltf",
  "lod": "kid-grown-m-light.lod.glb",
- "portrait": null,
+ "portrait": "kid-grown-m-light.portrait.jpg",
  "build": {
-  "hash": "183ab0f92f4057f8",
+  "hash": "2d42481ef0a35538",
   "spec": "people/kid-grown-m-light.json",
   "mpfb": "2.0.17",
   "blender": "5.2.2 LTS",
-  "date": "2026-10-07",
-  "seconds": 10.7
+  "date": "2026-12-29",
+  "seconds": 36.4
  },
  "stats": {
   "height_m": 1.802,
-  "tris": 63004,
-  "lod_tris": 20927,
-  "geometry_bytes": 1074004,
-  "lod_bytes": 302388,
-  "texture_bytes": 4857636,
-  "texture_mb_gpu": 71.8,
+  "tris": 67997,
+  "lod_tris": 20173,
+  "geometry_bytes": 1339640,
+  "lod_bytes": 365620,
+  "texture_bytes": 3771696,
+  "texture_mb_gpu": 59.2,
   "textures": [
-   "6c416ae1bc7fcfdc42d3.jpg",
-   "ed0b2f49869bb2feb118.jpg",
-   "75873766019e1c652359.png",
-   "c900345dbcf336ddd72f.png",
-   "f2a07799bfbd52c5f43f.jpg",
-   "2debe542515e95b2a852.png",
+   "19114347acf019b4fbec.jpg",
+   "347254ef746a606c15c7.jpg",
+   "2dcf38dd897cdfe98549.jpg",
+   "37f837e07f58b1ca2af7.jpg",
+   "9314f6dab0cbfdefb08f.jpg",
+   "746fc9765b8b78bedf2d.jpg",
+   "fd2959cbcf3898a57df6.jpg",
+   "aaabb10650ac122ce8e4.jpg",
+   "07ba536049b81b4736a8.png",
    "8832d0bec37ebf4e44ee.png",
    "1732a45dbc439924ec3f.png",
-   "70e529627c27591d63a4.png",
-   "2ee8d1ae21fe6a7bb70b.jpg",
+   "ec6f22f71b57c07d99cb.png",
+   "e5244005a7954949848d.jpg",
    "02a6c6e1cfdd67c0ba25.png",
    "4fc2f041608a1981e960.jpg"
   ],
@@ -67,7 +70,7 @@
   },
   {
    "kind": "eyebrows",
-   "name": "eyebrow003",
+   "name": "eyebrow001",
    "license": "CC0",
    "author": "makehuman_system",
    "pack": "makehuman_system_assets"
@@ -95,31 +98,10 @@
   },
   {
    "kind": "hair",
-   "name": "short04",
-   "license": "CC0",
-   "author": "makehuman_system",
-   "pack": "makehuman_system_assets"
-  },
-  {
-   "kind": "clothes",
-   "name": "namuhekam_male_polo_shirt",
-   "license": "CC0",
-   "author": "namuhekam",
-   "pack": "shirts01"
-  },
-  {
-   "kind": "clothes",
-   "name": "mindfront_male_trousers_2",
-   "license": "CC-BY",
-   "author": "Mindfront",
-   "pack": "pants02"
-  },
-  {
-   "kind": "clothes",
-   "name": "mindfront_shoes_monk_strap_male",
-   "license": "CC-BY",
-   "author": "Mindfront",
-   "pack": "shoes02"
+   "name": "hc_crop",
+   "license": "own",
+   "author": "",
+   "pack": "tools/kid_hair.py"
   }
  ],
  "license": "CC0 body (MPFB); asset licences listed per asset",
@@ -134,31 +116,38 @@
    "skin"
   ],
   "hair": [
-   "eyebrows:eyebrow003",
-   "hair:short04"
+   "eyebrows:eyebrow001",
+   "hair:cut"
   ],
   "clothes": [
-   "clothes:mindfront_male_trousers_2",
-   "clothes:namuhekam_male_polo_shirt"
+   "clothes:hc_wool_trousers",
+   "clothes:hc_wool_vest"
   ]
  },
  "tint_base": {
-  "skin": "#ECB593",
+  "skin": "#EAB599",
   "hair": "#C8C8C8",
   "clothes": {
-   "clothes:mindfront_male_trousers_2": "#DCDCDC",
-   "clothes:namuhekam_male_polo_shirt": "#DCDCDC"
+   "clothes:hc_linen_shirt": "#EDE8DA",
+   "clothes:hc_wool_trousers": "#DCDCDC",
+   "clothes:hc_wool_vest": "#DCDCDC"
   },
-  "skin_L": 77.9
+  "skin_L": 77.8
  },
  "tint_default": {
   "skin": null,
   "hair": "#7A5A3A",
   "clothes": {
-   "clothes:namuhekam_male_polo_shirt": "#6B2F2F",
-   "clothes:mindfront_male_trousers_2": "#4A4E57"
+   "clothes:hc_wool_trousers": "#3D4A63",
+   "clothes:hc_wool_vest": "#6A7058"
   }
  },
  "hip_m": 0.96,
- "head_m": 1.636
+ "head_m": 1.636,
+ "hangs": {
+  "clothes:hc_linen_shirt": "none",
+  "clothes:hc_wool_trousers": "none",
+  "clothes:hc_wool_vest": "none",
+  "clothes:hc_leather_shoes": "none"
+ }
 }
